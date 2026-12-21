@@ -1,0 +1,497 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PeakVista</title>
+    <link rel="icon" type="image/png" href="./banner/icon2.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+   <!-- Top Bar Start -->
+    <div class="container-fluid visitor-topbar py-2">
+        <div class="container d-flex justify-content-end align-items-center gap-4">
+            <span>
+                Visitors:
+                <span class="badge bg-warning text-dark" id="count">0</span>
+            </span>
+            <span>
+                Time:
+                <span class="badge bg-light text-dark" id="currentTime">
+                    --:--:--
+                </span>
+            </span>
+            <span>
+                Date:
+                <span class="badge bg-light text-dark" id="current-date">
+                    -- -- ----
+                </span>
+            </span>
+        </div>
+    </div>
+    <!-- Top Bar End -->
+
+    <!-- nav section start -->
+    <nav class="navbar navbar-expand-lg nav-body px-5">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="./banner/Mountaineering Peaks Adventure Logo.png" alt="" class="img img-fluid" width="150">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse ms-5" id="navbarNavAltMarkup">
+                <div class="navbar-nav fw-medium nav">
+                    <a class="nav-link" aria-current="page" href="./home.html">Home</a>
+                    <a class="nav-link " aria-current="page" href="./history.html">History</a>
+                    <a class="nav-link " aria-current="page" href="./types.html">Types</a>
+                    <a class="nav-link " aria-current="page" href="./Techniques.html">Techniques</a>
+                    <a class="nav-link " aria-current="page" href="./safety.html">Safety & Hazards</a>
+                    <a class="nav-link " aria-current="page" href="./gallery.html">Gallery</a>
+                    <a class="nav-link" aria-current="page" href="./about.html">About Us</a>
+                    <a class="nav-link" id="active" aria-current="page" href="./contact.html">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- nav section end -->
+
+<!-- Contact Us Start -->
+
+    <div class="container py-5">
+
+        <!-- Page Heading -->
+
+        <section class="intro-section py-0">
+            <div class="container text-center">
+                <h1 id="heading">
+                    Contact <span>Us</span>
+                </h1>
+
+
+                <p class="txt lead py-0">
+                    We would love to hear from you. If you have any questions,
+                    suggestions, or feedback about mountaineering, feel free
+                    to get in touch with us.
+                </p>
+            </div>
+        </section>
+
+
+        <div class="row g-4 align-items-stretch">
+
+            <!-- Left Side: Contact Information -->
+
+            <div class="col-lg-5">
+
+                <h2 class="mb-3 head1">
+                    Get In Touch
+                </h2>
+
+                <p class="text-secondary lead">
+                    Have questions about mountains, climbing techniques,
+                    or our website? Contact us using the information below.
+                    We are happy to hear your thoughts and suggestions.
+                </p>
+
+
+                <!-- Email Card -->
+
+                <div class=" mt-4 p-0">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Email Address
+                        </h5>
+
+                        <p class="card-text">
+                            rehanarain12uto@gmail.com
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Location Card -->
+
+                <div class="  mt-4 p-0">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Location
+                        </h5>
+
+                        <p class="card-text">
+                            Pakistan
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Website Card -->
+
+                <div class="  mt-4 p-0">
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Website
+                        </h5>
+
+                        <p class="card-text">
+                            Mountaineering – Explore, Climb & Discover
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+
+            <!-- Right Side: Contact Form -->
+
+            <div class="col-lg-7">
+
+                <div class="h-100 p-3 p-md-4">
+
+                    <div class="card-body">
+
+                        <h2 class="mb-3 head1">
+                            Send Us a Message
+                        </h2>
+
+                        <p class="text-secondary mb-4">
+                            Fill out the form below and share your
+                            questions or suggestions with us.
+                        </p>
+
+                        <form>
+
+                            <!-- Name and Email -->
+
+                            <div class="row g-3">
+
+                                <div class="col-md-6">
+
+                                    <label for="name" class="form-label">
+                                        Your Name
+                                    </label>
+
+                                    <input type="text" class="form-control" id="name" name="name"
+                                        placeholder="Enter your name" minlength="3" maxlength="15"
+                                        pattern="[A-Za-z ]{3,15}" title="Name must contain 3 to 15 alphabets only."
+                                        oninput="this.value = this.value.replace(/[^A-Za-z ]/g, '')" required>
+
+                                </div>
+
+                                <div class="col-md-6">
+
+                                    <label for="email" class="form-label">
+                                        Email Address
+                                    </label>
+
+                                    <input type="email" class="form-control" id="email" name="email"
+                                        placeholder="Enter your email" required>
+
+                                </div>
+
+                                <!-- Subject -->
+
+                                <div class="col-12">
+
+                                    <label for="subject" class="form-label">
+                                        Subject
+                                    </label>
+
+                                    <input type="text" class="form-control" id="subject" name="subject"
+                                        placeholder="Enter message subject" pattern="[A-Za-z ]+"
+                                        title="Subject must contain alphabets only."
+                                        oninput="this.value = this.value.replace(/[^A-Za-z ]/g, '')" required>
+
+                                </div>
+
+                                <!-- Message -->
+
+                                <div class="col-12">
+
+                                    <label for="message" class="form-label">
+                                        Your Message
+                                    </label>
+
+                                    <textarea class="form-control" id="message" name="message" rows="5"
+                                        placeholder="Write your message here..." required></textarea>
+
+                                </div>
+
+                                <!-- Submit Button -->
+
+                                <div class="col-12">
+
+                                    <button type="submit" class="btn btn-success px-4">
+                                        Send Message
+                                    </button>
+
+                                </div>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- Closing Section -->
+
+        <div class="text-center rounded p-4 p-md-5 mt-5 closing-sec">
+
+            <h2 class="mb-3 head1">
+                Stay Connected With Us
+            </h2>
+
+            <p class="lead mb-0">
+                Thank you for visiting our mountaineering website.
+                Your feedback and suggestions help us improve and
+                share more knowledge about the beautiful world
+                of mountains.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- Contact Us End -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- Ticker Start -->
+    <div class="ticker-bar">
+
+        <div class="ticker-label">
+            LATEST NEWS
+        </div>
+
+        <div class="ticker-content">
+            <div class="ticker-text">
+                <span>Welcome to PeakVista - Explore the Beauty of Mountains</span>
+                <span>Discover the World's Highest Peaks</span>
+                <span>Learn Mountaineering Techniques and Skills</span>
+                <span>Always Follow Mountain Safety Guidelines</span>
+                <span>Welcome to PeakVista - Explore the Beauty of Mountains</span>
+            </div>
+        </div>
+
+    </div>
+    <!-- Ticker End -->
+
+
+<!-- Footer Start -->
+    <footer class="footer mt-5">
+        <div class="container py-5">
+
+            <!-- Footer Main Content -->
+            <div class="row g-4">
+
+                <!-- Website Information -->
+                <div class="col-lg-4 col-md-6">
+                    <h2 class="footer-title fw-bold mb-3">
+                        MOUNTAINEERING
+                    </h2>
+
+                    <p class="footer-text">
+                        Discover the beauty of mountains and experience the thrill of adventure.
+                        Explore famous peaks, learn climbing techniques, and understand the
+                        importance of mountain safety.
+                    </p>
+
+                    <h6 class="footer-tagline mt-4">
+                        EXPLORE <span>•</span> CLIMB <span>•</span> DISCOVER
+                    </h6>
+                </div>
+
+                <!-- Website Navigation -->
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-heading mb-3">
+                        Quick Links
+                    </h5>
+
+                    <div class="row">
+                        <div class="col-6">
+                            <ul class="footer-links list-unstyled">
+                                <li><a href="./home.html">Home</a></li>
+                                <li><a href="./history.html">History</a></li>
+                                <li><a href="./types.html">Types</a></li>
+                                <li><a href="./Techniques.html">Techniques</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-6">
+                            <ul class="footer-links list-unstyled">
+                                <li><a href="./safety.html">Safety &amp; Hazards</a></li>
+                                <li><a href="./gallery.html">Gallery</a></li>
+                                <li><a href="./about.html">About Us</a></li>
+                                <li><a href="./contact.html">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact and Social Links -->
+                <div class="col-lg-4 col-md-12">
+                    <h5 class="footer-heading mb-3">
+                        Get In Touch
+                    </h5>
+
+                    <p class="footer-text mb-3">
+                        <i class="bi bi-envelope-fill me-2"></i>
+                        rehanarain12uto@gmail.com
+                    </p>
+
+                    <h6 class="footer-social-title mb-3">
+                        Follow Our Adventure
+                    </h6>
+
+                    <div class="footer-social-list">
+
+                        <!-- Instagram -->
+                        <a class="footer-social" href="https://www.instagram.com/rehanarain35/" target="_blank"
+                            rel="noopener noreferrer" aria-label="Visit Instagram">
+                            <span class="footer-social-icon"><svg class="social-logo instagram-logo" viewBox="0 0 24 24" role="img" aria-label="Instagram"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#C13584" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="#C13584" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="#E8C45A"/></svg></span>
+                            <span class="footer-social-name">Instagram</span>
+                            <span class="footer-social-arrow">↗</span>
+                        </a>
+
+                        <!-- YouTube -->
+                        <a class="footer-social" href="https://www.youtube.com/watch?v=BLGG1CAYVP4" target="_blank"
+                            rel="noopener noreferrer" aria-label="Visit YouTube">
+                            <span class="footer-social-icon"><svg class="social-logo youtube-logo" viewBox="0 0 24 24" role="img" aria-label="YouTube"><path fill="#FF0033" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8Z"/><path fill="#fff" d="m9.6 15.4 6.2-3.4-6.2-3.4z"/></svg></span>
+                            <span class="footer-social-name">YouTube</span>
+                            <span class="footer-social-arrow">↗</span>
+                        </a>
+
+                        <!-- Facebook -->
+                        <a class="footer-social" href="https://www.facebook.com/" target="_blank"
+                            rel="noopener noreferrer" aria-label="Visit Facebook">
+                            <span class="footer-social-icon"><svg class="social-logo facebook-logo" viewBox="0 0 24 24" role="img" aria-label="Facebook"><path fill="#1877F2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.3c0-3 1.8-4.7 4.5-4.7 1.3 0 2.6.2 2.6.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12Z"/></svg></span>
+                            <span class="footer-social-name">Facebook</span>
+                            <span class="footer-social-arrow">↗</span>
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Location Section -->
+            <div class="footer-map-section text-center">
+
+                <div class="footer-map-heading">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    <h5>Our Location</h5>
+                    <p>Your Current Location</p>
+                </div>
+
+                <div class="footer-map">
+                    <div id="map" role="application" aria-label="Map showing your current location">
+                        Allow location access to display your current location on the map.
+                    </div>
+                </div>
+
+            </div>
+
+            <hr class="footer-line">
+
+            <!-- Copyright -->
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+
+                <p class="footer-copyright mb-0">
+                    &copy; 2026 Mountaineering. All Rights Reserved.
+                </p>
+
+                <p class="footer-copyright mb-0">
+                    Made for mountain lovers.
+                </p>
+
+            </div>
+
+        </div>
+    </footer>
+    <!-- Footer End -->
+
+
+
+
+
+
+
+
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="./script.js"></script>
+
+</html>

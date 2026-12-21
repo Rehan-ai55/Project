@@ -1,0 +1,561 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PeakVista</title>
+    <link rel="icon" type="image/png" href="./banner/icon2.png">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Top Bar Start -->
+    <div class="container-fluid visitor-topbar py-2">
+        <div class="container d-flex justify-content-end align-items-center gap-4">
+            <span>
+                Visitors:
+                <span class="badge bg-warning text-dark" id="count">0</span>
+            </span>
+            <span>
+                Time:
+                <span class="badge bg-light text-dark" id="currentTime">
+                    --:--:--
+                </span>
+            </span>
+            <span>
+                Date:
+                <span class="badge bg-light text-dark" id="current-date">
+                    -- -- ----
+                </span>
+            </span>
+        </div>
+    </div>
+    <!-- Top Bar End -->
+
+    <!-- nav section start -->
+    <nav class="navbar navbar-expand-lg nav-body px-5">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="./banner/Mountaineering Peaks Adventure Logo.png" alt="" class="img img-fluid" width="150">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup"
+                aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse ms-5" id="navbarNavAltMarkup">
+                <div class="navbar-nav fw-medium nav">
+                    <a class="nav-link" aria-current="page" href="./home.html">Home</a>
+                    <a class="nav-link " aria-current="page" href="./history.html">History</a>
+                    <a class="nav-link " aria-current="page" href="./types.html">Types</a>
+                    <a class="nav-link " aria-current="page" href="./Techniques.html">Techniques</a>
+                    <a class="nav-link " aria-current="page" href="./safety.html">Safety & Hazards</a>
+                    <a class="nav-link " aria-current="page" href="./gallery.html">Gallery</a>
+                    <a class="nav-link" id="active" aria-current="page" href="./about.html">About Us</a>
+                    <a class="nav-link" aria-current="page" href="./contact.html">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- nav section end -->
+
+<!-- About Us Start -->
+
+    <div class="container py-5">
+
+        <!-- Page Heading -->
+       <section class="intro-section py-0">
+            <div class="container text-center">
+                <h1 id="heading">
+                     About <span>Us</span>
+                </h1>
+                
+                
+                <p class="txt lead py-0">
+                   Discover our passion for mountains, adventure, exploration,
+            and the wonderful world of mountaineering.
+                </p>
+            </div>
+        </section>
+
+        <!-- Who We Are -->
+        <div class="row align-items-center g-4 mb-5 py-5">
+
+            <div class="col-lg-6">
+                <img src="./About/who-we-are.webp" class="img-fluid rounded" alt="Mountaineers Exploring Mountains">
+            </div>
+
+            <div class="col-lg-6">
+
+                <h2 class="mb-3 head1">
+                    Who We Are
+                </h2>
+
+                <p class="txt lead">
+                    We are a mountaineering information website dedicated
+                    to exploring mountains, climbing adventures, and
+                    the beauty of nature.
+                </p>
+
+                <p class="txt lead">
+                    Our goal is to share useful information about famous
+                    mountains, climbing techniques, safety measures,
+                    and mountaineering history. We aim to inspire
+                    adventure lovers to discover the exciting world
+                    of mountain exploration.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Our Mission and Vision -->
+        <h2 class="text-center mt-5 mb-3 head1">
+            Our Mission & Vision
+        </h2>
+
+        <p class="text-center mb-4 lead">
+            Our purpose and future goals in the world of mountaineering.
+        </p>
+
+        <div class="row justify-content-evenly">
+
+            <!-- Mission -->
+            <div class="card my-box mt-4 p-0" style="width: 18rem;">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">
+                        Our Mission
+                    </h5>
+
+                    <p class="card-text">
+                        Our mission is to provide helpful information
+                        about mountains, climbing techniques, safety,
+                        and adventure. We want to encourage people
+                        to explore nature and learn about mountaineering.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Vision -->
+            <div class="card my-box mt-4 p-0" style="width: 18rem;">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">
+                        Our Vision
+                    </h5>
+
+                    <p class="card-text">
+                        Our vision is to inspire people to appreciate
+                        mountain environments, discover new destinations,
+                        and develop an interest in responsible
+                        mountain exploration.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Organizations & Clubs Section Start -->
+        <section class="py-5">
+
+            <!-- Organizations Section Heading -->
+            <h2 class="text-center mt-5 mb-3 head1">
+                Mountaineering Organizations &amp; Clubs
+            </h2>
+
+            <p class="text-center mb-4 lead">
+                Explore organizations that support mountaineering, climbing,
+                training, and responsible mountain adventures.
+            </p>
+
+            <!-- Organizations Cards Start -->
+            <div class="row justify-content-evenly">
+
+                <!-- Alpine Club of Pakistan Card Start -->
+                <div class="card my-box mt-4 p-0" style="width: 18rem;">
+                      <img alt="Mount Everest" class="card-img-top" src="./About/Alpine Club of Pakistan.webp" />
+
+                    <!-- Add your Alpine Club of Pakistan image here -->
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Alpine Club of Pakistan
+                        </h5>
+
+                        <p class="card-text">
+                            Supports mountaineering, climbing, training, and expeditions
+                            across Pakistan's mountain ranges.
+                        </p>
+
+                        <p class="card-text">
+                            <strong>Location:</strong> Rawalpindi, Pakistan
+                        </p>
+
+                        <a class="btn btn-mountain" href="https://alpineclubpakistan.org/"
+                            target="_blank" rel="noopener noreferrer">Visit Website</a>
+
+                    </div>
+
+                </div>
+                <!-- Alpine Club of Pakistan Card End -->
+
+
+                <!-- UIAA Card Start -->
+                <div class="card my-box mt-4 p-0" style="width: 18rem;">
+                      <img alt="Mount Everest" class="card-img-top" src="./About/UIAA.webp" />
+
+                    <!-- Add your UIAA image here -->
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            UIAA
+                        </h5>
+
+                        <p class="card-text">
+                            The International Climbing and Mountaineering Federation
+                            promotes safe and responsible climbing worldwide.
+                        </p>
+
+                        <p class="card-text">
+                            <strong>Location:</strong> Bern, Switzerland
+                        </p>
+
+                        <a class="btn btn-mountain" href="https://www.theuiaa.org/"
+                            target="_blank" rel="noopener noreferrer">Visit Website</a>
+
+                    </div>
+
+                </div>
+                <!-- UIAA Card End -->
+
+
+                <!-- Nepal Mountaineering Association Card Start -->
+                <div class="card my-box mt-4 p-0" style="width: 18rem;">
+                      <img alt="Mount Everest" class="card-img-top" src="./About/Nepal Mountaineering Association.webp" />
+
+                    <!-- Add your Nepal Mountaineering Association image here -->
+
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Nepal Mountaineering Association
+                        </h5>
+
+                        <p class="card-text">
+                            Supports mountaineering activities and the climbing community
+                            in Nepal through mountain-sport.
+                        </p>
+
+                        <p class="card-text">
+                            <strong>Location:</strong> Kathmandu, Nepal
+                        </p>
+
+                        <a class="btn btn-mountain" href="https://nepalmountaineering.org/"
+                            target="_blank" rel="noopener noreferrer">Visit Website</a>
+
+                    </div>
+
+                </div>
+                <!-- Nepal Mountaineering Association Card End -->
+
+            </div>
+            <!-- Organizations Cards End -->
+
+        </section>
+        <!-- Organizations & Clubs Section End -->
+
+
+        <!-- What You Can Explore -->
+        <h2 class="text-center mt-5 mb-3 head1">
+            What You Can Explore
+        </h2>
+
+        <p class="text-center mb-4 lead">
+            Discover different topics and experiences available
+            throughout our website.
+        </p>
+
+        <div class="row justify-content-evenly align-items-stretch explore-cards">
+
+            <!-- Mountains -->
+            <div class="card my-box mt-4 p-0" style="width: 18rem;">
+
+                <img src="./About/mountains.webp" class="card-img-top" alt="Mountain Exploration">
+
+
+                <div class="card-body">
+
+                    <h5 class="card-title">
+                        Mountains
+                    </h5>
+
+                    <p class="card-text">
+                        Explore famous mountain peaks from around
+                        the world and discover their beauty,
+                        locations, and unique features.
+                    </p>
+                    <a href="./gallery.html" class="btn btn-mountain">Explore More</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Techniques -->
+            <div class="card my-box mt-4 p-0" style="width: 18rem;">
+
+                <img src="./About/techniques.webp" class="card-img-top" alt="Rock Climbing Techniques">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">
+                        Techniques
+                    </h5>
+
+                    <p class="card-text">
+                        Learn different climbing techniques,
+                        essential skills, and methods used
+                        by mountaineers.
+                    </p>
+                    <a href="./Techniques.html" class="btn btn-mountain">Explore More</a>
+
+                </div>
+
+            </div>
+
+
+            <!-- Safety -->
+            <div class="card my-box mt-4 p-0" style="width: 18rem;">
+
+                <img src="./About/safety.webp" class="card-img-top" alt="Mountaineering Safety Equipment">
+
+                <div class="card-body">
+
+                    <h5 class="card-title">
+                        Safety & Hazards
+                    </h5>
+
+                    <p class="card-text">
+                        Understand mountain hazards, safety
+                        guidelines, and the importance of
+                        proper climbing equipment.
+                    </p>
+                    <a href="./safety.html" class="btn btn-mountain">Explore More</a>
+
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- Closing Section -->
+        <div class="closing-sec  text-center rounded p-4 p-md-5 mt-5">
+
+            <h2 class="mb-3 head1">
+                Explore. Climb. Discover.
+            </h2>
+
+            <p class="lead mb-0">
+                Every mountain has a story and every adventure
+                creates unforgettable memories. Explore new places,
+                appreciate nature, and discover the wonderful
+                world of mountaineering.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- About Us End -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Ticker Start -->
+    <div class="ticker-bar">
+
+        <div class="ticker-label">
+            LATEST NEWS
+        </div>
+
+        <div class="ticker-content">
+            <div class="ticker-text">
+                <span>Welcome to PeakVista - Explore the Beauty of Mountains</span>
+                <span>Discover the World's Highest Peaks</span>
+                <span>Learn Mountaineering Techniques and Skills</span>
+                <span>Always Follow Mountain Safety Guidelines</span>
+                <span>Welcome to PeakVista - Explore the Beauty of Mountains</span>
+            </div>
+        </div>
+
+    </div>
+    <!-- Ticker End -->
+
+
+<!-- Footer Start -->
+    <footer class="footer mt-5">
+        <div class="container py-5">
+            <div class="row g-4">
+
+                <!-- Website Information -->
+                <div class="col-lg-4 col-md-6">
+                    <h2 class="footer-title fw-bold mb-3">
+                        MOUNTAINEERING
+                    </h2>
+
+                    <p class="footer-text">
+                        Discover the beauty of mountains and experience the thrill of adventure.
+                        Explore famous peaks, learn climbing techniques, and understand the
+                        importance of mountain safety.
+                    </p>
+
+                    <h6 class="footer-tagline mt-4">
+                        EXPLORE <span>•</span> CLIMB <span>•</span> DISCOVER
+                    </h6>
+                </div>
+
+                <!-- Website Navigation -->
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-heading mb-3">Quick Links</h5>
+
+                    <div class="row">
+                        <div class="col-6">
+                            <ul class="footer-links list-unstyled">
+                                <li><a href="./home.html">Home</a></li>
+                                <li><a href="./history.html">History</a></li>
+                                <li><a href="./types.html">Types</a></li>
+                                <li><a href="./Techniques.html">Techniques</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-6">
+                            <ul class="footer-links list-unstyled">
+                                <li><a href="./safety.html">Safety &amp; Hazards</a></li>
+                                <li><a href="./gallery.html">Gallery</a></li>
+                                <li><a href="./about.html">About Us</a></li>
+                                <li><a href="./contact.html">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact and Social Links -->
+                <div class="col-lg-4 col-md-12">
+                    <h5 class="footer-heading mb-3">Get In Touch</h5>
+
+                    <p class="footer-text mb-2">
+                        <i class="bi bi-envelope-fill me-2"></i>
+                        rehanarain12uto@gmail.com
+                    </p>
+
+                    <p class="footer-text mb-3">
+                        <i class="bi bi-geo-alt-fill me-2"></i>
+                        Pakistan
+                    </p>
+
+                    <h6 class="footer-social-title mb-3">
+                        Follow Our Adventure
+                    </h6>
+
+                    <div class="footer-social-list">
+
+                        <!-- Instagram -->
+                        <a class="footer-social" href="https://www.instagram.com/rehanarain35/" target="_blank"
+                            rel="noopener noreferrer" aria-label="Visit Instagram">
+                            <span class="footer-social-icon"><svg class="social-logo instagram-logo" viewBox="0 0 24 24" role="img" aria-label="Instagram"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#C13584" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="#C13584" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="#E8C45A"/></svg></span>
+                            <span class="footer-social-name">Instagram</span>
+                            <span class="footer-social-arrow">↗</span>
+                        </a>
+
+                        <!-- YouTube -->
+                        <a class="footer-social" href="https://www.youtube.com/watch?v=BLGG1CAYVP4" target="_blank"
+                            rel="noopener noreferrer" aria-label="Visit YouTube">
+                            <span class="footer-social-icon"><svg class="social-logo youtube-logo" viewBox="0 0 24 24" role="img" aria-label="YouTube"><path fill="#FF0033" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8Z"/><path fill="#fff" d="m9.6 15.4 6.2-3.4-6.2-3.4z"/></svg></span>
+                            <span class="footer-social-name">YouTube</span>
+                            <span class="footer-social-arrow">↗</span>
+                        </a>
+
+                        <!-- Facebook -->
+                        <a class="footer-social" href="https://www.facebook.com/" target="_blank"
+                            rel="noopener noreferrer" aria-label="Visit Facebook">
+                            <span class="footer-social-icon"><svg class="social-logo facebook-logo" viewBox="0 0 24 24" role="img" aria-label="Facebook"><path fill="#1877F2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.3c0-3 1.8-4.7 4.5-4.7 1.3 0 2.6.2 2.6.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12Z"/></svg></span>
+                            <span class="footer-social-name">Facebook</span>
+                            <span class="footer-social-arrow">↗</span>
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <hr class="footer-line">
+
+            <!-- Copyright -->
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+
+                <p class="footer-copyright mb-0">
+                    &copy; 2026 Mountaineering. All Rights Reserved.
+                </p>
+
+                <p class="footer-copyright mb-0">
+                    Made for mountain lovers.
+                </p>
+
+            </div>
+        </div>
+    </footer>
+    <!-- Footer End -->
+
+
+
+
+
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="./script.js"></script>
+
+</html>

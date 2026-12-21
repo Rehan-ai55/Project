@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>PeakVista</title>
+    <link href="./banner/icon2.png" rel="icon" type="image/png" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Top Bar Start -->
+    <div class="container-fluid visitor-topbar py-2">
+        <div class="container d-flex justify-content-end align-items-center gap-4">
+            <span>
+                Visitors:
+                <span class="badge bg-warning text-dark" id="count">0</span>
+            </span>
+            <span>
+                Time:
+                <span class="badge bg-light text-dark" id="currentTime">
+                    --:--:--
+                </span>
+            </span>
+            <span>
+                Date:
+                <span class="badge bg-light text-dark" id="current-date">
+                    -- -- ----
+                </span>
+            </span>
+        </div>
+    </div>
+    <!-- Top Bar End -->
+
+
+    <!-- nav section start -->
+    <nav class="navbar navbar-expand-lg nav-body px-5">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img alt="" class="img img-fluid" src="./banner/Mountaineering Peaks Adventure Logo.png" width="150" />
+            </a>
+            <button aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation"
+                class="navbar-toggler" data-bs-target="#navbarNavAltMarkup" data-bs-toggle="collapse" type="button">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse ms-5" id="navbarNavAltMarkup">
+                <div class="navbar-nav fw-medium nav">
+                    <a aria-current="page" class="nav-link" href="./home.html" id="active">Home</a>
+                    <a aria-current="page" class="nav-link" href="./history.html">History</a>
+                    <a aria-current="page" class="nav-link" href="./types.html">Types</a>
+                    <a aria-current="page" class="nav-link" href="./Techniques.html">Techniques</a>
+                    <a aria-current="page" class="nav-link" href="./safety.html">Safety &amp; Hazards</a>
+                    <a aria-current="page" class="nav-link" href="./gallery.html">Gallery</a>
+                    <a aria-current="page" class="nav-link" href="./about.html">About Us</a>
+                    <a aria-current="page" class="nav-link" href="./contact.html">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- nav section end -->
+
+<!-- slider section start -->
+    <div class="carousel slide" data-bs-interval="3000" data-bs-ride="carousel" id="carouselExampleIndicators">
+        <div class="carousel-indicators">
+            <button aria-current="true" aria-label="Slide 1" class="active" data-bs-slide-to="0"
+                data-bs-target="#carouselExampleIndicators" type="button"></button>
+            <button aria-label="Slide 2" data-bs-slide-to="1" data-bs-target="#carouselExampleIndicators"
+                type="button"></button>
+            <button aria-label="Slide 3" data-bs-slide-to="2" data-bs-target="#carouselExampleIndicators"
+                type="button"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img alt="slide1" class="d-block w-100" src="./banner/1.webp" />
+            </div>
+            <div class="carousel-item">
+                <img alt="slide2" class="d-block w-100" src="./banner/2.webp" />
+            </div>
+            <div class="carousel-item">
+                <img alt="slide3" class="d-block w-100" src="./banner/3.webp" />
+            </div>
+        </div>
+        <button class="carousel-control-prev" data-bs-slide="prev" data-bs-target="#carouselExampleIndicators"
+            type="button">
+            <span aria-hidden="true" class="carousel-control-prev-icon"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" data-bs-slide="next" data-bs-target="#carouselExampleIndicators"
+            type="button">
+            <span aria-hidden="true" class="carousel-control-next-icon"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+    <!-- slider section end -->
+
+
+
+    <!-- Main Content Section Start -->
+    <section class="intro-section">
+        <div class="container text-center">
+            <span class="intro-label">EXPLORE THE WORLD OF MOUNTAINS</span>
+            <h1 id="heading">
+                Welcome to Our <span>Mountaineering</span> Website
+            </h1>
+            <p class="lead">
+                Discover the thrill of mountaineering with our comprehensive
+                guide and resources.
+            </p>
+            <div class="intro-divider"></div>
+            <p class="para2 lead">
+                Mountains are among the most beautiful wonders of nature.
+                They offer breathtaking views, fresh air, and exciting adventures.
+                From snow-covered peaks to green valleys, every mountain has
+                its own beauty and challenges. Explore the world's highest
+                mountains, discover hidden places, and experience the thrill
+                of mountaineering.
+            </p>
+            <div class="intro-tagline">
+                <span>EXPLORE</span>
+                <span>•</span>
+                <span>CLIMB</span>
+                <span>•</span>
+                <span>DISCOVER</span>
+            </div>
+        </div>
+    </section>
+    <!-- Main Content Section End -->
+
+
+
+    <!-- featured section start -->
+    <div class="container py-4">
+        <h2 class="text-center mb-4 head1">Featured Mountaineering Destinations</h2>
+        <div class="row justify-content-evenly">
+            <div class="card my-box mt-4 p-0" style="width: 18rem;">
+                <img alt="Mount Everest" class="card-img-top" src="./home page/mount-everst.webp" />
+                <div class="card-body">
+                    <h5 class="card-title card-title">Mount Everest</h5>
+                    <p class="card-text">Mount Everest is the highest mountain in the world, standing at 8,848.86 meters
+                        above sea
+                        level. It is located in the Himalayas, on the border between Nepal and China. </p>
+                    <button aria-label="Read more about Mount Everest" class="btn btn-mountain modal-open-btn mt-3"
+                        data-bs-target="#homeModal1" data-bs-toggle="modal" type="button">Read More</button>
+                </div>
+            </div>
+            <div class="card my-box mt-4 p-0" style="width: 18rem;">
+                <img alt="K2 Mountain" class="card-img-top" src="./home page/k2-mountain.webp" />
+                <div class="card-body">
+                    <h5 class="card-title card-title">K2 Mountain</h5>
+                    <p class="card-text">K2 is the world's second-highest mountain, standing at 8,611 meters above sea
+                        level. It
+                        is located in the Karakoram Range, on the border between Pakistan and China. </p>
+                    <button aria-label="Read more about K2 Mountain" class="btn btn-mountain modal-open-btn mt-3"
+                        data-bs-target="#homeModal2" data-bs-toggle="modal" type="button">Read More</button>
+                </div>
+            </div>
+            <div class="card my-box mt-4 p-0" style="width: 18rem;">
+                <img alt="Nanga Parbat" class="card-img-top" src="./home page/nanga-parbat.webp" />
+                <div class="card-body">
+                    <h5 class="card-title card-title">Nanga Parbat</h5>
+                    <p class="card-text">Nanga Parbat is the ninth-highest mountain in the world, standing at 8,126
+                        meters above
+                        sea level. It is located in the Himalayas, in the Gilgit-Baltistan region of Pakistan. </p>
+                    <button aria-label="Read more about Nanga Parbat" class="btn btn-mountain modal-open-btn mt-3"
+                        data-bs-target="#homeModal3" data-bs-toggle="modal" type="button">Read More</button>
+                </div>
+            </div>
+            <div class="card my-box mt-4 p-0" style="width: 18rem;">
+                <img alt="Matterhorn" class="card-img-top" src="./home page/matterhorn.webp" />
+                <div class="card-body">
+                    <h5 class="card-title card-title">Matterhorn</h5>
+                    <p class="card-text">The Matterhorn is a distinctive peak in the Alps, located on the border between
+                        Switzerland and Italy. It is known for its nearly perfect pyramidal shape. </p>
+                    <button aria-label="Read more about Matterhorn" class="btn btn-mountain modal-open-btn mt-3"
+                        data-bs-target="#homeModal4" data-bs-toggle="modal" type="button">Read More</button>
+                </div>
+            </div>
+            <div class="card my-box mt-4 p-0" style="width: 18rem;">
+                <img alt="Denali" class="card-img-top" src="./home page/denali.webp" />
+                <div class="card-body">
+                    <h5 class="card-title card-title">Denali</h5>
+                    <p class="card-text">Denali is the highest peak in North America, standing at 6,190 meters above sea
+                        level. It
+                        is located in the Alaska Range in the state of Alaska, United States. </p>
+                    <button aria-label="Read more about Denali" class="btn btn-mountain modal-open-btn mt-3"
+                        data-bs-target="#homeModal5" data-bs-toggle="modal" type="button">Read More</button>
+                </div>
+            </div>
+            <div class="card my-box mt-4 p-0" style="width: 18rem;">
+                <img alt="Mont Blanc" class="card-img-top" src="./home page/mont-blanc.webp" />
+                <div class="card-body">
+                    <h5 class="card-title card-title">Mont Blanc</h5>
+                    <p class="card-text">Mont Blanc is the highest peak in the Alps, standing at 4,807 meters above sea
+                        level. It
+                        is located in the Graian Alps, on the border between France and Italy. </p>
+                    <button aria-label="Read more about Mont Blanc" class="btn btn-mountain modal-open-btn mt-3"
+                        data-bs-target="#homeModal6" data-bs-toggle="modal" type="button">Read More</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- featured section end -->
+
+    <!-- Types of Mountaineering Start -->
+    <section class="container py-5">
+        <h2 class="section-title text-center mb-2">
+            Types of Mountaineering
+        </h2>
+        <p class="text-center mb-4">
+            Explore different styles of mountain adventures
+        </p>
+        <div class="row g-4">
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 shadow-sm">
+                    <img alt="Alpine Climbing" class="card-img-top" src="./Types/Alpine_climbing.webp" />
+                    <div class="card-body">
+                        <h5 class="card-title">Alpine Climbing</h5>
+                        <p class="card-text">Explore high mountain peaks and challenging routes.</p>
+                        <a class="btn btn-mountain" href="types.html">Explore More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 shadow-sm">
+                    <img alt="Ice Climbing" class="card-img-top" src="./Types/Ice_Climbing1.webp" />
+                    <div class="card-body">
+                        <h5 class="card-title">Ice Climbing</h5>
+                        <p class="card-text">Experience the thrill of climbing frozen surfaces.</p>
+                        <a class="btn btn-mountain" href="types.html">Explore More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 shadow-sm">
+                    <img alt="Bouldering Climbing" class="card-img-top" src="./Types/Bouldering_Climbing.webp" />
+                    <div class="card-body">
+                        <h5 class="card-title">Bouldering Climbing</h5>
+                        <p class="card-text">Test your strength and problem-solving skills </p>
+                        <a class="btn btn-mountain" href="types.html">Explore More</a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card h-100 shadow-sm">
+                    <img alt="Winter Climbing" class="card-img-top" src="./Types/Wintre Climbing.webp" />
+                    <div class="card-body">
+                        <h5 class="card-title">Winter Climbing</h5>
+                        <p class="card-text">Discover the beauty of snowy mountain adventures.</p>
+                        <a class="btn btn-mountain" href="types.html">Explore More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Types of Mountaineering End -->
+
+    <!-- Why Choose Mountaineering Start -->
+    <section class="why-section py-5">
+        <div class="container">
+            <h2 class="section-title text-center mb-4">
+                Why Choose Mountaineering?
+            </h2>
+            <div class="row g-4 text-center">
+                <div class="col-md-4">
+                    <div class="why-card p-4 h-100">
+                        <h3>Explore Nature</h3>
+                        <p>Discover beautiful mountains, valleys and natural landscapes.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="why-card p-4 h-100">
+                        <h3>Build Confidence</h3>
+                        <p>Challenge yourself and develop strength and confidence.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="why-card p-4 h-100">
+                        <h3>Adventure</h3>
+                        <p>Experience exciting journeys and unforgettable adventures.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Why Choose Mountaineering End -->
+
+
+    <!-- Mountain Facts Start -->
+    <section class="container py-5">
+        <h2 class="section-title text-center mb-4">
+            Mountain Facts &amp; Records
+        </h2>
+        <div class="row g-4 text-center">
+            <div class="col-md-4">
+                <div class="fact-card p-4 h-100">
+                    <h3>Mount Everest</h3>
+                    <h2>8,848.86 m</h2>
+                    <p>The highest mountain in the world.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="fact-card p-4 h-100">
+                    <h3>K2 Mountain</h3>
+                    <h2>8,611 m</h2>
+                    <p>The world's second-highest mountain.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="fact-card p-4 h-100">
+                    <h3>Nanga Parbat</h3>
+                    <h2>8,126 m</h2>
+                    <p>The ninth-highest mountain in the world.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Mountain Facts End -->
+
+
+    <!-- Closing Section Start -->
+    <div class="container mb-5">
+        <div class="text-center rounded p-4 p-md-5 mt-5 closing-sec">
+            <h2 class="mb-3 head1">
+                Start Your Mountain Adventure
+            </h2>
+            <p class="lead mb-4">
+                Discover breathtaking mountain destinations, explore
+                exciting climbing adventures, and learn about the
+                wonderful world of mountaineering. Your next adventure
+                begins here!
+            </p>
+        </div>
+    </div>
+    <!-- Closing Section End -->
+
+    <!-- Ticker Start -->
+    <div class="ticker-bar">
+
+        <div class="ticker-label">
+            LATEST NEWS
+        </div>
+
+        <div class="ticker-content">
+            <div class="ticker-text">
+                <span>Welcome to PeakVista - Explore the Beauty of Mountains</span>
+                <span>Discover the World's Highest Peaks</span>
+                <span>Learn Mountaineering Techniques and Skills</span>
+                <span>Always Follow Mountain Safety Guidelines</span>
+                <span>Welcome to PeakVista - Explore the Beauty of Mountains</span>
+            </div>
+        </div>
+
+    </div>
+    <!-- Ticker End -->
+
+
+<!-- Footer Start -->
+    <footer class="footer mt-5">
+        <div class="container py-5">
+            <div class="row g-4">
+
+                <!-- Website Information -->
+                <div class="col-lg-4 col-md-6">
+                    <h2 class="footer-title fw-bold mb-3">
+                        MOUNTAINEERING
+                    </h2>
+
+                    <p class="footer-text">
+                        Discover the beauty of mountains and experience the thrill of adventure.
+                        Explore famous peaks, learn climbing techniques, and understand the
+                        importance of mountain safety.
+                    </p>
+
+                    <h6 class="footer-tagline mt-4">
+                        EXPLORE <span>•</span> CLIMB <span>•</span> DISCOVER
+                    </h6>
+                </div>
+
+                <!-- Website Navigation -->
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-heading mb-3">Quick Links</h5>
+
+                    <div class="row">
+                        <div class="col-6">
+                            <ul class="footer-links list-unstyled">
+                                <li><a href="./home.html">Home</a></li>
+                                <li><a href="./history.html">History</a></li>
+                                <li><a href="./types.html">Types</a></li>
+                                <li><a href="./Techniques.html">Techniques</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-6">
+                            <ul class="footer-links list-unstyled">
+                                <li><a href="./safety.html">Safety &amp; Hazards</a></li>
+                                <li><a href="./gallery.html">Gallery</a></li>
+                                <li><a href="./about.html">About Us</a></li>
+                                <li><a href="./contact.html">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact and Social Links -->
+                <div class="col-lg-4 col-md-12">
+                    <h5 class="footer-heading mb-3">Get In Touch</h5>
+
+                    <p class="footer-text mb-2">
+                        <i class="bi bi-envelope-fill me-2"></i>
+                        rehanarain12uto@gmail.com
+                    </p>
+
+                    <p class="footer-text mb-3">
+                        <i class="bi bi-geo-alt-fill me-2"></i>
+                        Pakistan
+                    </p>
+
+                    <h6 class="footer-social-title mb-3">
+                        Follow Our Adventure
+                    </h6>
+
+                    <div class="footer-social-list">
+
+                        <!-- Instagram -->
+                        <a class="footer-social" href="https://www.instagram.com/rehanarain35/" target="_blank"
+                            rel="noopener noreferrer" aria-label="Visit Instagram">
+                            <span class="footer-social-icon"><svg class="social-logo instagram-logo" viewBox="0 0 24 24" role="img" aria-label="Instagram"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#C13584" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="#C13584" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="#E8C45A"/></svg></span>
+                            <span class="footer-social-name">Instagram</span>
+                            <span class="footer-social-arrow">↗</span>
+                        </a>
+
+                        <!-- YouTube -->
+                        <a class="footer-social" href="https://www.youtube.com/watch?v=BLGG1CAYVP4" target="_blank"
+                            rel="noopener noreferrer" aria-label="Visit YouTube">
+                            <span class="footer-social-icon"><svg class="social-logo youtube-logo" viewBox="0 0 24 24" role="img" aria-label="YouTube"><path fill="#FF0033" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8Z"/><path fill="#fff" d="m9.6 15.4 6.2-3.4-6.2-3.4z"/></svg></span>
+                            <span class="footer-social-name">YouTube</span>
+                            <span class="footer-social-arrow">↗</span>
+                        </a>
+
+                        <!-- Facebook -->
+                        <a class="footer-social" href="https://www.facebook.com/" target="_blank"
+                            rel="noopener noreferrer" aria-label="Visit Facebook">
+                            <span class="footer-social-icon"><svg class="social-logo facebook-logo" viewBox="0 0 24 24" role="img" aria-label="Facebook"><path fill="#1877F2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.3c0-3 1.8-4.7 4.5-4.7 1.3 0 2.6.2 2.6.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12Z"/></svg></span>
+                            <span class="footer-social-name">Facebook</span>
+                            <span class="footer-social-arrow">↗</span>
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <hr class="footer-line">
+
+            <!-- Copyright -->
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+
+                <p class="footer-copyright mb-0">
+                    &copy; 2026 Mountaineering. All Rights Reserved.
+                </p>
+
+                <p class="footer-copyright mb-0">
+                    Made for mountain lovers.
+                </p>
+
+            </div>
+        </div>
+    </footer>
+    <!-- Footer End -->
+
+
+    <!-- modal sec start -->
+    <div>
+
+        <!-- Modal 1 -->
+        <div aria-hidden="true" aria-labelledby="homeModal1Label" class="modal fade mountain-modal" id="homeModal1"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="homeModal1Label">Mount Everest</h5><button aria-label="Close"
+                            class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">Mount Everest is the highest mountain in the world, standing at 8,848.86
+                            meters
+                            above sea
+                            level. It is located in the Himalayas, on the border between Nepal and China. </p>
+                        <p class="modal-extra-text mt-3">Its summit lies in the Mahalangur Himal section of the
+                            Himalayas.
+                            The standard South Col route approaches from Nepal, while another major route approaches
+                            from
+                            Tibet. Climbers must prepare for extreme cold, thin air, changing weather, and the physical
+                            effects of high altitude.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 2 -->
+        <div aria-hidden="true" aria-labelledby="homeModal2Label" class="modal fade mountain-modal" id="homeModal2"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="homeModal2Label">K2 Mountain</h5><button aria-label="Close"
+                            class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">K2 is the world's second-highest mountain, standing at 8,611 meters above
+                            sea
+                            level. It
+                            is located in the Karakoram Range, on the border between Pakistan and China. </p>
+                        <p class="modal-extra-text mt-3">K2 is known for its steep, technical terrain and unpredictable
+                            mountain conditions. It is climbed in the Karakoram, most commonly from the Pakistan side.
+                            Its
+                            combination of altitude, exposure, and difficult climbing makes careful planning and
+                            experienced
+                            teams especially important.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 3 -->
+        <div aria-hidden="true" aria-labelledby="homeModal3Label" class="modal fade mountain-modal" id="homeModal3"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="homeModal3Label">Nanga Parbat</h5><button aria-label="Close"
+                            class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">Nanga Parbat is the ninth-highest mountain in the world, standing at 8,126
+                            meters above
+                            sea level. It is located in the Himalayas, in the Gilgit-Baltistan region of Pakistan. </p>
+                        <p class="modal-extra-text mt-3">Nanga Parbat is often called the 'Killer Mountain' because of
+                            the
+                            serious challenges it has presented to climbers. Its enormous Rupal Face is one of the
+                            highest
+                            mountain faces in the world. Expeditions must account for avalanches, weather changes, and
+                            the
+                            long approach through remote mountain terrain.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 4 -->
+        <div aria-hidden="true" aria-labelledby="homeModal4Label" class="modal fade mountain-modal" id="homeModal4"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="homeModal4Label">Matterhorn</h5><button aria-label="Close"
+                            class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">The Matterhorn is a distinctive peak in the Alps, located on the border
+                            between
+                            Switzerland and Italy. It is known for its nearly perfect pyramidal shape. </p>
+                        <p class="modal-extra-text mt-3">The Matterhorn's four-sided pyramid shape makes it one of the
+                            most
+                            recognizable peaks in the Alps. Its ridges involve exposed rock climbing, and conditions can
+                            change quickly with altitude. Climbers generally need solid alpine experience, route
+                            knowledge,
+                            and suitable equipment.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 5 -->
+        <div aria-hidden="true" aria-labelledby="homeModal5Label" class="modal fade mountain-modal" id="homeModal5"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="homeModal5Label">Denali</h5><button aria-label="Close"
+                            class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">Denali is the highest peak in North America, standing at 6,190 meters above
+                            sea
+                            level. It
+                            is located in the Alaska Range in the state of Alaska, United States. </p>
+                        <p class="modal-extra-text mt-3">Denali's great elevation and northern location create very cold
+                            conditions and a demanding high-altitude environment. Many expeditions use the West Buttress
+                            route and carry their own supplies across glacier terrain. Acclimatization, crevasse
+                            awareness,
+                            and weather judgment are key parts of preparation.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 6 -->
+        <div aria-hidden="true" aria-labelledby="homeModal6Label" class="modal fade mountain-modal" id="homeModal6"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="homeModal6Label">Mont Blanc</h5><button aria-label="Close"
+                            class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">Mont Blanc is the highest peak in the Alps, standing at 4,807 meters above
+                            sea
+                            level. It
+                            is located in the Graian Alps, on the border between France and Italy. </p>
+                        <p class="modal-extra-text mt-3">Mont Blanc attracts mountaineers because it combines
+                            high-altitude
+                            travel with classic Alpine scenery. Routes vary in difficulty, and even popular approaches
+                            involve glacier travel and objective hazards. Climbers should check current mountain
+                            conditions
+                            and choose a route that matches their experience.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- modal sec end -->
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./script.js"></script>
+
+</html>

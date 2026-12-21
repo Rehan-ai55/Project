@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>PeakVista</title>
+    <link href="./banner/icon2.png" rel="icon" type="image/png" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+</head>
+
+<body>
+   <!-- Top Bar Start -->
+    <div class="container-fluid visitor-topbar py-2">
+        <div class="container d-flex justify-content-end align-items-center gap-4">
+            <span>
+                Visitors:
+                <span class="badge bg-warning text-dark" id="count">0</span>
+            </span>
+            <span>
+                Time:
+                <span class="badge bg-light text-dark" id="currentTime">
+                    --:--:--
+                </span>
+            </span>
+            <span>
+                Date:
+                <span class="badge bg-light text-dark" id="current-date">
+                    -- -- ----
+                </span>
+            </span>
+        </div>
+    </div>
+    <!-- Top Bar End -->
+
+
+
+    <!-- nav section start -->
+    <nav class="navbar navbar-expand-lg nav-body px-5">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img alt="" class="img img-fluid" src="./banner/Mountaineering Peaks Adventure Logo.png" width="150" />
+            </a>
+            <button aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation"
+                class="navbar-toggler" data-bs-target="#navbarNavAltMarkup" data-bs-toggle="collapse" type="button">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse ms-5" id="navbarNavAltMarkup">
+                <div class="navbar-nav fw-medium nav">
+                    <a aria-current="page" class="nav-link" href="./home.html">Home</a>
+                    <a aria-current="page" class="nav-link" href="./history.html">History</a>
+                    <a aria-current="page" class="nav-link" href="./types.html" id="active">Types</a>
+                    <a aria-current="page" class="nav-link" href="./Techniques.html">Techniques</a>
+                    <a aria-current="page" class="nav-link" href="./safety.html">Safety &amp; Hazards</a>
+                    <a aria-current="page" class="nav-link" href="./gallery.html">Gallery</a>
+                    <a aria-current="page" class="nav-link" href="./about.html">About Us</a>
+                    <a aria-current="page" class="nav-link" href="./contact.html">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- nav section end -->
+
+<!--Types of Mountaineering start -->
+    <div class="container py-4 mountaineering-types">
+        <section class="intro-section">
+            <div class="container text-center">     
+                <h1 id="heading">
+                    Featured <span>Mountaineering</span> Destinations
+                </h1>
+                <p class="lead">
+                    Explore breathtaking mountain destinations.
+                </p>
+                <div class="intro-divider"></div>
+                <p class="para2 lead">
+                    Mountaineering is an exciting outdoor activity that involves climbing mountains and exploring
+                    challenging
+                    natural environments. There are different types of mountaineering, and each offers a unique
+                    experience,
+                    difficulty level, and adventure. Some involve climbing icy mountains, while others focus on rocky
+                    surfaces
+                    and high-altitude expeditions.
+                </p>
+            </div>
+        </section>
+        <div class="row justify-content-evenly">
+            <div class="card my-box mt-4 p-0" style="width: 18rem;">
+                <img alt="Bouldering Climbing" class="card-img-top" src="./Types/Bouldering_Climbing.webp" />
+                <div class="card-body">
+                    <h5 class="card-title card-title">Bouldering Climbing</h5>
+                    <p class="card-text">Bouldering is a form of rock climbing that involves short, powerful moves on
+                        small rock formations or artificial boulders. It is typically done without ropes or harnesses.
+                    </p>
+                    <button aria-label="Read more about Bouldering Climbing"
+                        class="btn btn-mountain modal-open-btn mt-3" data-bs-target="#typeModal1" data-bs-toggle="modal"
+                        type="button">Read More</button>
+                </div>
+            </div>
+            <div class="card my-box mt-4 p-0" style="width: 18rem;">
+                <img alt="Ice Climbing" class="card-img-top" src="./Types/Ice_Climbing1.webp" />
+                <div class="card-body">
+                    <h5 class="card-title card-title">Ice Climbing</h5>
+                    <p class="card-text">Ice climbing is a type of climbing that involves ascending ice formations such
+                        as waterfalls, frozen streams, or natural ice structures. It requires specialized equipment and
+                        techniques for safe navigation. </p>
+                    <button aria-label="Read more about Ice Climbing" class="btn btn-mountain modal-open-btn mt-3"
+                        data-bs-target="#typeModal2" data-bs-toggle="modal" type="button">Read More</button>
+                </div>
+            </div>
+            <div class="card my-box mt-4 p-0" style="width: 18rem;">
+                <img alt="Traditional Climbing" class="card-img-top" src="./Types/Traditional climbing.webp" />
+                <div class="card-body">
+                    <h5 class="card-title card-title">Traditional Climbing</h5>
+                    <p class="card-text">Traditional climbing involves using fixed equipment such as pitons and cams to
+                        protect climbers during ascent. It requires careful placement of protection devices and is often
+                        done in natural rock environments. </p>
+                    <button aria-label="Read more about Traditional Climbing"
+                        class="btn btn-mountain modal-open-btn mt-3" data-bs-target="#typeModal3" data-bs-toggle="modal"
+                        type="button">Read More</button>
+                </div>
+            </div>
+            <div class="card my-box mt-4 p-0" style="width: 18rem;">
+                <img alt="Via Ferrata Climbing" class="card-img-top" src="./Types/Via Ferrata Climbing.webp" />
+                <div class="card-body">
+                    <h5 class="card-title card-title">Via Ferrata Climbing</h5>
+                    <p class="card-text">Via Ferrata climbing involves traversing fixed cables and ladders attached to
+                        rock faces. It is a popular form of mountaineering that offers a unique challenge. </p>
+                    <button aria-label="Read more about Via Ferrata Climbing"
+                        class="btn btn-mountain modal-open-btn mt-3" data-bs-target="#typeModal4" data-bs-toggle="modal"
+                        type="button">Read More</button>
+                </div>
+            </div>
+            <div class="card my-box mt-4 p-0" style="width: 18rem;">
+                <img alt="Alpine Climbing" class="card-img-top" src="./Types/Alpine_climbing.webp" />
+                <div class="card-body">
+                    <h5 class="card-title card-title">Alpine Climbing</h5>
+                    <p class="card-text">Alpine climbing involves ascending mountains in the alpine zone, typically
+                        above the tree line. It requires specialized skills and equipment for navigating. </p>
+                    <button aria-label="Read more about Alpine Climbing" class="btn btn-mountain modal-open-btn mt-3"
+                        data-bs-target="#typeModal5" data-bs-toggle="modal" type="button">Read More</button>
+                </div>
+            </div>
+            <div class="card my-box mt-4 p-0" style="width: 18rem;">
+                <img alt="Winter Climbing" class="card-img-top" src="./Types/Wintre Climbing.webp" />
+                <div class="card-body">
+                    <h5 class="card-title card-title">Winter Climbing</h5>
+                    <p class="card-text">Winter climbing involves ascending mountains during the colder months, often in
+                        icy conditions. It requires specialized equipment and techniques for safe navigation. </p>
+                    <button aria-label="Read more about Winter Climbing" class="btn btn-mountain modal-open-btn mt-3"
+                        data-bs-target="#typeModal6" data-bs-toggle="modal" type="button">Read More</button>
+                </div>
+            </div>
+            <div class="card my-box mt-4 p-0" style="width: 18rem;">
+                <img alt="Big Wall Climbing" class="card-img-top" src="./Types/big wall climbing.webp" />
+                <div class="card-body">
+                    <h5 class="card-title card-title">Big Wall Climbing</h5>
+                    <p class="card-text">Big wall climbing involves ascending large vertical rock faces over an extended
+                        period. It requires extensive planning, logistics, and teamwork for successful ascent. </p>
+                    <button aria-label="Read more about Big Wall Climbing" class="btn btn-mountain modal-open-btn mt-3"
+                        data-bs-target="#typeModal7" data-bs-toggle="modal" type="button">Read More</button>
+                </div>
+            </div>
+            <div class="card my-box mt-4 p-0" style="width: 18rem;">
+                <img alt="Mixed Climbing" class="card-img-top" src="./Types/Mixed Climbinmg.webp" />
+                <div class="card-body">
+                    <h5 class="card-title card-title">Mixed Climbing</h5>
+                    <p class="card-text">Mixed climbing involves ascending rock and ice formations, combining techniques
+                        from both disciplines. It requires specialized equipment and skills for safe navigation. </p>
+                    <button aria-label="Read more about Mixed Climbing" class="btn btn-mountain modal-open-btn mt-3"
+                        data-bs-target="#typeModal8" data-bs-toggle="modal" type="button">Read More</button>
+                </div>
+            </div>
+            <div class="card my-box mt-4 p-0" style="width: 18rem;">
+                <img alt="Sport Climbing" class="card-img-top" src="./Types/sport climbing.webp" />
+                <div class="card-body">
+                    <h5 class="card-title card-title">Sport Climbing</h5>
+                    <p class="card-text">Sport climbing involves ascending rock faces with pre-placed bolts for
+                        protection. It requires specific techniques and equipment for safe navigation. </p>
+                    <button aria-label="Read more about Sport Climbing" class="btn btn-mountain modal-open-btn mt-3"
+                        data-bs-target="#typeModal9" data-bs-toggle="modal" type="button">Read More</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Types of Mountaineering end -->
+
+
+    <!-- Closing Section Start -->
+    <div class="container mb-5">
+        <div class="text-center rounded p-4 p-md-5 mt-5 closing-sec">
+            <h2 class="mb-3 head1">
+                Find Your Climbing Style
+            </h2>
+            <p class="lead mb-0">
+                Every climbing style offers a different challenge
+                and experience. Discover the type of mountaineering
+                that interests you, develop your skills, and explore
+                the amazing world of mountain adventures.
+            </p>
+        </div>
+    </div>
+    <!--  Closing Section End -->
+
+
+     <!-- Ticker Start -->
+    <div class="ticker-bar">
+
+        <div class="ticker-label">
+            LATEST NEWS
+        </div>
+
+        <div class="ticker-content">
+            <div class="ticker-text">
+                <span>Welcome to PeakVista - Explore the Beauty of Mountains</span>
+                <span>Discover the World's Highest Peaks</span>
+                <span>Learn Mountaineering Techniques and Skills</span>
+                <span>Always Follow Mountain Safety Guidelines</span>
+                <span>Welcome to PeakVista - Explore the Beauty of Mountains</span>
+            </div>
+        </div>
+
+    </div>
+    <!-- Ticker End -->
+
+
+<!-- Footer Start -->
+    <footer class="footer mt-5">
+        <div class="container py-5">
+            <div class="row g-4">
+
+                <!-- Website Information -->
+                <div class="col-lg-4 col-md-6">
+                    <h2 class="footer-title fw-bold mb-3">
+                        MOUNTAINEERING
+                    </h2>
+
+                    <p class="footer-text">
+                        Discover the beauty of mountains and experience the thrill of adventure.
+                        Explore famous peaks, learn climbing techniques, and understand the
+                        importance of mountain safety.
+                    </p>
+
+                    <h6 class="footer-tagline mt-4">
+                        EXPLORE <span>•</span> CLIMB <span>•</span> DISCOVER
+                    </h6>
+                </div>
+
+                <!-- Website Navigation -->
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-heading mb-3">Quick Links</h5>
+
+                    <div class="row">
+                        <div class="col-6">
+                            <ul class="footer-links list-unstyled">
+                                <li><a href="./home.html">Home</a></li>
+                                <li><a href="./history.html">History</a></li>
+                                <li><a href="./types.html">Types</a></li>
+                                <li><a href="./Techniques.html">Techniques</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-6">
+                            <ul class="footer-links list-unstyled">
+                                <li><a href="./safety.html">Safety &amp; Hazards</a></li>
+                                <li><a href="./gallery.html">Gallery</a></li>
+                                <li><a href="./about.html">About Us</a></li>
+                                <li><a href="./contact.html">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact and Social Links -->
+                <div class="col-lg-4 col-md-12">
+                    <h5 class="footer-heading mb-3">Get In Touch</h5>
+
+                    <p class="footer-text mb-2">
+                        <i class="bi bi-envelope-fill me-2"></i>
+                        rehanarain12uto@gmail.com
+                    </p>
+
+                    <p class="footer-text mb-3">
+                        <i class="bi bi-geo-alt-fill me-2"></i>
+                        Pakistan
+                    </p>
+
+                    <h6 class="footer-social-title mb-3">
+                        Follow Our Adventure
+                    </h6>
+
+                    <div class="footer-social-list">
+
+                        <!-- Instagram -->
+                        <a class="footer-social" href="https://www.instagram.com/rehanarain35/" target="_blank"
+                            rel="noopener noreferrer" aria-label="Visit Instagram">
+                            <span class="footer-social-icon"><svg class="social-logo instagram-logo" viewBox="0 0 24 24" role="img" aria-label="Instagram"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#C13584" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="#C13584" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="#E8C45A"/></svg></span>
+                            <span class="footer-social-name">Instagram</span>
+                            <span class="footer-social-arrow">↗</span>
+                        </a>
+
+                        <!-- YouTube -->
+                        <a class="footer-social" href="https://www.youtube.com/watch?v=BLGG1CAYVP4" target="_blank"
+                            rel="noopener noreferrer" aria-label="Visit YouTube">
+                            <span class="footer-social-icon"><svg class="social-logo youtube-logo" viewBox="0 0 24 24" role="img" aria-label="YouTube"><path fill="#FF0033" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8Z"/><path fill="#fff" d="m9.6 15.4 6.2-3.4-6.2-3.4z"/></svg></span>
+                            <span class="footer-social-name">YouTube</span>
+                            <span class="footer-social-arrow">↗</span>
+                        </a>
+
+                        <!-- Facebook -->
+                        <a class="footer-social" href="https://www.facebook.com/" target="_blank"
+                            rel="noopener noreferrer" aria-label="Visit Facebook">
+                            <span class="footer-social-icon"><svg class="social-logo facebook-logo" viewBox="0 0 24 24" role="img" aria-label="Facebook"><path fill="#1877F2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.3c0-3 1.8-4.7 4.5-4.7 1.3 0 2.6.2 2.6.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12Z"/></svg></span>
+                            <span class="footer-social-name">Facebook</span>
+                            <span class="footer-social-arrow">↗</span>
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <hr class="footer-line">
+
+            <!-- Copyright -->
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+
+                <p class="footer-copyright mb-0">
+                    &copy; 2026 Mountaineering. All Rights Reserved.
+                </p>
+
+                <p class="footer-copyright mb-0">
+                    Made for mountain lovers.
+                </p>
+
+            </div>
+        </div>
+    </footer>
+    <!-- Footer End -->
+
+    <!-- modal sec start -->
+    <div>
+        <!-- Modal 1 -->
+        <div aria-hidden="true" aria-labelledby="typeModal1Label" class="modal fade mountain-modal" id="typeModal1"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="typeModal1Label">Bouldering Climbing</h5><button aria-label="Close"
+                            class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">Bouldering is a form of rock climbing that involves short, powerful moves
+                            on
+                            small rock formations or artificial boulders. It is typically done without ropes or
+                            harnesses.
+                        </p>
+                        <p class="modal-extra-text mt-3">Bouldering focuses on short climbing problems that emphasize
+                            balance, strength, technique, and movement. Climbers usually work close to the ground and
+                            use
+                            crash pads and spotters to reduce the risk of injury. Problems are often repeated to refine
+                            body
+                            position and efficient movement.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 2 -->
+        <div aria-hidden="true" aria-labelledby="typeModal2Label" class="modal fade mountain-modal" id="typeModal2"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="typeModal2Label">Ice Climbing</h5><button aria-label="Close"
+                            class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">Ice climbing is a type of climbing that involves ascending ice formations
+                            such
+                            as waterfalls, frozen streams, or natural ice structures. It requires specialized equipment
+                            and
+                            techniques for safe navigation. </p>
+                        <p class="modal-extra-text mt-3">Ice climbers use specialized tools and crampons to move up
+                            frozen
+                            surfaces. Conditions depend on temperature, water flow, and the quality of the ice, so
+                            routes
+                            can change during a season. A helmet, suitable protection, rope skills, and instruction from
+                            an
+                            experienced climber are important.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 3 -->
+        <div aria-hidden="true" aria-labelledby="typeModal3Label" class="modal fade mountain-modal" id="typeModal3"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="typeModal3Label">Traditional Climbing</h5><button aria-label="Close"
+                            class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">Traditional climbing involves using fixed equipment such as pitons and cams
+                            to
+                            protect climbers during ascent. It requires careful placement of protection devices and is
+                            often
+                            done in natural rock environments. </p>
+                        <p class="modal-extra-text mt-3">Traditional climbers place removable protection such as cams
+                            and
+                            nuts into suitable cracks as they ascend, then remove it after the climb. This requires
+                            judgment
+                            about rock quality, placement direction, and spacing. Learning placements and building
+                            reliable
+                            anchors should be done with experienced instruction.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 4 -->
+        <div aria-hidden="true" aria-labelledby="typeModal4Label" class="modal fade mountain-modal" id="typeModal4"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="typeModal4Label">Via Ferrata Climbing</h5><button aria-label="Close"
+                            class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">Via Ferrata climbing involves traversing fixed cables and ladders attached
+                            to
+                            rock faces. It is a popular form of mountaineering that offers a unique challenge and
+                            stunning
+                            views. </p>
+                        <p class="modal-extra-text mt-3">A via ferrata route uses fixed cables, ladders, and metal rungs
+                            to
+                            help climbers cross steep terrain. Participants normally use a suitable harness and via
+                            ferrata
+                            lanyard designed for the system. Routes still involve exposure, weather risks, and physical
+                            effort, so check route difficulty and conditions beforehand.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 5 -->
+        <div aria-hidden="true" aria-labelledby="typeModal5Label" class="modal fade mountain-modal" id="typeModal5"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="typeModal5Label">Alpine Climbing</h5><button aria-label="Close"
+                            class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">Alpine climbing involves ascending mountains in the alpine zone, typically
+                            above the tree line. It requires specialized skills and equipment for navigating challenging
+                            terrain and weather conditions. </p>
+                        <p class="modal-extra-text mt-3">Alpine climbing combines rock, snow, and sometimes ice travel
+                            in
+                            high mountain environments. A typical outing may involve an early start, glacier approaches,
+                            exposed ridges, and changing weather. Good fitness, efficient movement, navigation, and the
+                            ability to make safe decisions are essential.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 6 -->
+        <div aria-hidden="true" aria-labelledby="typeModal6Label" class="modal fade mountain-modal" id="typeModal6"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="typeModal6Label">Winter Climbing</h5><button aria-label="Close"
+                            class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">Winter climbing involves ascending mountains during the colder months,
+                            often in
+                            icy conditions. It requires specialized equipment and techniques for safe navigation. </p>
+                        <p class="modal-extra-text mt-3">Winter climbing adds cold, snow, ice, and shorter daylight
+                            hours to
+                            the challenges of a mountain route. Clothing must manage moisture and heat, while equipment
+                            may
+                            include crampons, an ice axe, and appropriate protection. Careful weather checks and
+                            conservative decisions are especially important.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 7 -->
+        <div aria-hidden="true" aria-labelledby="typeModal7Label" class="modal fade mountain-modal" id="typeModal7"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="typeModal7Label">Big Wall Climbing</h5><button aria-label="Close"
+                            class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">Big wall climbing involves ascending large vertical rock faces over an
+                            extended
+                            period. It requires extensive planning, logistics, and teamwork for successful ascent. </p>
+                        <p class="modal-extra-text mt-3">Big wall routes can take many hours or several days and may
+                            require
+                            hauling equipment, managing ropes, and planning bivouacs. Teams divide responsibilities and
+                            organize food, water, communication, and emergency plans. Experience with multi-pitch
+                            climbing
+                            and efficient rope systems is important before attempting a major wall.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 8 -->
+        <div aria-hidden="true" aria-labelledby="typeModal8Label" class="modal fade mountain-modal" id="typeModal8"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="typeModal8Label">Mixed Climbing</h5><button aria-label="Close"
+                            class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">Mixed climbing involves ascending rock and ice formations, combining
+                            techniques
+                            from both disciplines. It requires specialized equipment and skills for safe navigation.
+                        </p>
+                        <p class="modal-extra-text mt-3">Mixed climbing uses both rock and ice features, sometimes on
+                            the
+                            same pitch. Climbers may combine ice tools, crampons, rock holds, and specialized protection
+                            depending on the route. Conditions and equipment choices can be complex, so this discipline
+                            calls for advanced skills and careful assessment.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 9 -->
+        <div aria-hidden="true" aria-labelledby="typeModal9Label" class="modal fade mountain-modal" id="typeModal9"
+            tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="typeModal9Label">Sport Climbing</h5><button aria-label="Close"
+                            class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">Sport climbing involves ascending rock faces with pre-placed bolts for
+                            protection. It requires specific techniques and equipment for safe navigation. </p>
+                        <p class="modal-extra-text mt-3">Sport routes use fixed bolts for protection, and climbers clip
+                            the
+                            rope into quickdraws as they ascend. The route still requires sound movement, clipping
+                            technique, belaying, and careful equipment checks. Inspect fixed hardware where possible and
+                            learn safe clipping and lowering practices from an instructor.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- modal sec end -->
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./script.js"></script>
+
+</html>

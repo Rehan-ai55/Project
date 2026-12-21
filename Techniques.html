@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>PeakVista</title>
+    <link href="./banner/icon2.png" rel="icon" type="image/png" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+</head>
+
+<body>
+<!-- Top Bar Start -->
+    <div class="container-fluid visitor-topbar py-2">
+        <div class="container d-flex justify-content-end align-items-center gap-4">
+            <span>
+                Visitors:
+                <span class="badge bg-warning text-dark" id="count">0</span>
+            </span>
+            <span>
+                Time:
+                <span class="badge bg-light text-dark" id="currentTime">
+                    --:--:--
+                </span>
+            </span>
+            <span>
+                Date:
+                <span class="badge bg-light text-dark" id="current-date">
+                    -- -- ----
+                </span>
+            </span>
+        </div>
+    </div>
+    <!-- Top Bar End -->
+
+
+    <!-- nav section start -->
+    <nav class="navbar navbar-expand-lg nav-body px-5">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img alt="" class="img img-fluid" src="./banner/Mountaineering Peaks Adventure Logo.png" width="150" />
+            </a>
+            <button aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation"
+                class="navbar-toggler" data-bs-target="#navbarNavAltMarkup" data-bs-toggle="collapse" type="button">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse ms-5" id="navbarNavAltMarkup">
+                <div class="navbar-nav fw-medium nav">
+                    <a aria-current="page" class="nav-link" href="./home.html">Home</a>
+                    <a aria-current="page" class="nav-link" href="./history.html">History</a>
+                    <a aria-current="page" class="nav-link" href="./types.html">Types</a>
+                    <a aria-current="page" class="nav-link" href="./Techniques.html" id="active">Techniques</a>
+                    <a aria-current="page" class="nav-link" href="./safety.html">Safety &amp; Hazards</a>
+                    <a aria-current="page" class="nav-link" href="./gallery.html">Gallery</a>
+                    <a aria-current="page" class="nav-link" href="./about.html">About Us</a>
+                    <a aria-current="page" class="nav-link" href="./contact.html">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- nav section end -->
+
+<!-- Techniques Start -->
+    <div class="container py-5">
+        <!-- Heading and Introduction -->
+        <section class="intro-section py-0">
+            <div class="container text-center">
+                <h1 id="heading">
+                    Mountaineering <span>Techniques</span>
+                </h1>
+                <p class="lead">
+                    Explore breathtaking mountain destinations.
+                </p>
+                <div class="intro-divider"></div>
+                <p class="para2 lead">
+                    Mountaineering techniques are essential skills and methods used by
+                    climbers to navigate challenging terrains, maintain balance, and
+                    improve their climbing experience. These techniques include rope
+                    management, belaying, ice axe use, rappelling, and route finding.
+                    Learning these skills helps climbers handle different mountain
+                    conditions and improve their climbing abilities.
+                </p>
+            </div>
+        </section>
+        <!-- Techniques Cards -->
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 technique-card-grid py-5">
+            <!-- Card 1 -->
+            <div class="col d-flex">
+                <div class="card my-box p-0 h-100">
+                    <img alt="Belaying Technique" class="card-img-top" src="./Techniques/Belaying Technique2.webp" />
+                    <div class="card-body">
+                        <h5 class="card-title">Belaying Technique</h5>
+                        <p class="card-text">
+                            Belaying is a rope-management technique used to protect
+                            a climber during climbing. A climbing partner controls
+                            the rope with a special belay device to help manage rope
+                            movement and reduce the distance of a fall. Proper
+                            training, communication, and attention are essential
+                            for belaying safely.
+                        </p>
+                        <button aria-label="Read more about Belaying Technique"
+                            class="btn btn-mountain modal-open-btn mt-3" data-bs-target="#techniqueModal1"
+                            data-bs-toggle="modal" type="button">Read More</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 2 -->
+            <div class="col d-flex">
+                <div class="card my-box p-0 h-100">
+                    <img alt="Footwork and Balance" class="card-img-top" src="./Techniques/Footwork and balance.webp" />
+                    <div class="card-body">
+                        <h5 class="card-title">Footwork and Balance</h5>
+                        <p class="card-text">
+                            Proper footwork and balance are essential techniques
+                            in mountaineering that help climbers maintain stability
+                            and control while navigating challenging terrains.
+                            These skills involve precise placement of feet and
+                            maintaining a low center of gravity.
+                        </p>
+                        <button aria-label="Read more about Footwork and Balance"
+                            class="btn btn-mountain modal-open-btn mt-3" data-bs-target="#techniqueModal2"
+                            data-bs-toggle="modal" type="button">Read More</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 3 -->
+            <div class="col d-flex">
+                <div class="card my-box p-0 h-100">
+                    <img alt="Handholds and Grips" class="card-img-top" src="./Techniques/Handholds And Grips.webp" />
+                    <div class="card-body">
+                        <h5 class="card-title">Handholds and Grips</h5>
+                        <p class="card-text">
+                            Handholds and grips are important techniques used in
+                            rock climbing. Climbers use different rock edges, cracks,
+                            and surfaces to hold their body weight while moving
+                            upward. Proper hand placement and grip control help
+                            maintain balance and stability during a climb.
+                        </p>
+                        <button aria-label="Read more about Handholds and Grips"
+                            class="btn btn-mountain modal-open-btn mt-3" data-bs-target="#techniqueModal3"
+                            data-bs-toggle="modal" type="button">Read More</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 4 -->
+            <div class="col d-flex">
+                <div class="card my-box p-0 h-100">
+                    <img alt="Ice Axe Techniques" class="card-img-top" src="./Techniques/Ice Axe Techniques.webp" />
+                    <div class="card-body">
+                        <h5 class="card-title">Ice Axe Techniques</h5>
+                        <p class="card-text">
+                            Ice axe techniques are essential for safe ice climbing
+                            and mountaineering. These techniques include proper use
+                            of the ice axe for self-arrest, balance, and support
+                            on icy terrain. Learning these techniques helps climbers
+                            move more confidently in challenging conditions.
+                        </p>
+                        <button aria-label="Read more about Ice Axe Techniques"
+                            class="btn btn-mountain modal-open-btn mt-3" data-bs-target="#techniqueModal4"
+                            data-bs-toggle="modal" type="button">Read More</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 5 -->
+            <div class="col d-flex">
+                <div class="card my-box p-0 h-100">
+                    <img alt="Rappelling" class="card-img-top" src="./Techniques/Rappeling.webp" />
+                    <div class="card-body">
+                        <h5 class="card-title">Rappelling</h5>
+                        <p class="card-text">
+                            Rappelling is a technique used to descend a rock face
+                            or cliff using a rope and harness. It is an essential
+                            skill for mountaineers and climbers to safely navigate
+                            steep terrain. Proper rappelling techniques ensure
+                            controlled descent and minimize the risk of accidents.
+                        </p>
+                        <button aria-label="Read more about Rappelling" class="btn btn-mountain modal-open-btn mt-3"
+                            data-bs-target="#techniqueModal5" data-bs-toggle="modal" type="button">Read More</button>
+                    </div>
+                </div>
+            </div>
+            <!-- Card 6 -->
+            <div class="col d-flex">
+                <div class="card my-box p-0 h-100">
+                    <img alt="Route Finding" class="card-img-top" src="./Techniques/Route Finding.webp" />
+                    <div class="card-body">
+                        <h5 class="card-title">Route Finding</h5>
+                        <p class="card-text">
+                            Route finding is the process of choosing a suitable
+                            path while climbing a mountain. Climbers study maps,
+                            terrain features, weather conditions, and possible
+                            obstacles to identify a safe and practical route.
+                            Good route-finding skills help climbers avoid dangerous
+                            areas and reach their destination more efficiently.
+                        </p>
+                        <button aria-label="Read more about Route Finding" class="btn btn-mountain modal-open-btn mt-3"
+                            data-bs-target="#techniqueModal6" data-bs-toggle="modal" type="button">Read More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Essential Climbing Skills -->
+        <div class="mt-5 pt-4">
+            <h2 class="text-center mb-3 head1">
+                Essential Climbing Skills
+            </h2>
+            <p class="text-center text-secondary mb-4 lead">
+                Important skills that help climbers improve their performance
+                and handle challenging mountain terrain.
+            </p>
+            <div class="row row-cols-1 row-cols-md-2 g-4 skill-card-grid">
+                <!-- Skill 1 -->
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0 skill-card">
+                        <div class="card-body p-4">
+                            <h5 class="card-title">
+                                01. Maintain Balance
+                            </h5>
+                            <p class="card-text">
+                                Practice proper foot placement and body positioning
+                                to maintain balance while climbing rocky and
+                                uneven surfaces.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Skill 2 -->
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0 skill-card">
+                        <div class="card-body p-4">
+                            <h5 class="card-title">
+                                02. Learn Rope Skills
+                            </h5>
+                            <p class="card-text">
+                                Understand basic rope handling, knot tying,
+                                and belaying techniques through proper
+                                instruction and practice.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Skill 3 -->
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0 skill-card">
+                        <div class="card-body p-4">
+                            <h5 class="card-title">
+                                03. Use Equipment Correctly
+                            </h5>
+                            <p class="card-text">
+                                Learn how to use climbing equipment such as
+                                helmets, harnesses, ropes, crampons, and
+                                ice axes correctly.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Skill 4 -->
+                <div class="col">
+                    <div class="card h-100 shadow-sm border-0 skill-card">
+                        <div class="card-body p-4">
+                            <h5 class="card-title">
+                                04. Improve Navigation
+                            </h5>
+                            <p class="card-text">
+                                Practice reading maps, using a compass,
+                                and understanding mountain terrain to
+                                navigate climbing routes effectively.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Closing Section -->
+        <div class="closing-sec text-center rounded p-4 p-md-5 mt-5">
+            <h2 class="mb-3">
+                Master the Skills of Climbing
+            </h2>
+            <p class="mb-0 lead">
+                Learning mountaineering techniques is an important part
+                of every climbing journey. Develop your skills, improve
+                your confidence, and explore the mountains with proper
+                knowledge, practice, and preparation.
+            </p>
+        </div>
+    </div>
+    <!-- Techniques End -->
+
+    <!-- Ticker Start -->
+    <div class="ticker-bar">
+
+        <div class="ticker-label">
+            LATEST NEWS
+        </div>
+
+        <div class="ticker-content">
+            <div class="ticker-text">
+                <span>Welcome to PeakVista - Explore the Beauty of Mountains</span>
+                <span>Discover the World's Highest Peaks</span>
+                <span>Learn Mountaineering Techniques and Skills</span>
+                <span>Always Follow Mountain Safety Guidelines</span>
+                <span>Welcome to PeakVista - Explore the Beauty of Mountains</span>
+            </div>
+        </div>
+
+    </div>
+    <!-- Ticker End -->
+
+
+<!-- Footer Start -->
+    <footer class="footer mt-5">
+        <div class="container py-5">
+            <div class="row g-4">
+
+                <!-- Website Information -->
+                <div class="col-lg-4 col-md-6">
+                    <h2 class="footer-title fw-bold mb-3">
+                        MOUNTAINEERING
+                    </h2>
+
+                    <p class="footer-text">
+                        Discover the beauty of mountains and experience the thrill of adventure.
+                        Explore famous peaks, learn climbing techniques, and understand the
+                        importance of mountain safety.
+                    </p>
+
+                    <h6 class="footer-tagline mt-4">
+                        EXPLORE <span>•</span> CLIMB <span>•</span> DISCOVER
+                    </h6>
+                </div>
+
+                <!-- Website Navigation -->
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-heading mb-3">Quick Links</h5>
+
+                    <div class="row">
+                        <div class="col-6">
+                            <ul class="footer-links list-unstyled">
+                                <li><a href="./home.html">Home</a></li>
+                                <li><a href="./history.html">History</a></li>
+                                <li><a href="./types.html">Types</a></li>
+                                <li><a href="./Techniques.html">Techniques</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-6">
+                            <ul class="footer-links list-unstyled">
+                                <li><a href="./safety.html">Safety &amp; Hazards</a></li>
+                                <li><a href="./gallery.html">Gallery</a></li>
+                                <li><a href="./about.html">About Us</a></li>
+                                <li><a href="./contact.html">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact and Social Links -->
+                <div class="col-lg-4 col-md-12">
+                    <h5 class="footer-heading mb-3">Get In Touch</h5>
+
+                    <p class="footer-text mb-2">
+                        <i class="bi bi-envelope-fill me-2"></i>
+                        rehanarain12uto@gmail.com
+                    </p>
+
+                    <p class="footer-text mb-3">
+                        <i class="bi bi-geo-alt-fill me-2"></i>
+                        Pakistan
+                    </p>
+
+                    <h6 class="footer-social-title mb-3">
+                        Follow Our Adventure
+                    </h6>
+
+                    <div class="footer-social-list">
+
+                        <!-- Instagram -->
+                        <a class="footer-social" href="https://www.instagram.com/rehanarain35/" target="_blank"
+                            rel="noopener noreferrer" aria-label="Visit Instagram">
+                            <span class="footer-social-icon"><svg class="social-logo instagram-logo" viewBox="0 0 24 24" role="img" aria-label="Instagram"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#C13584" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="#C13584" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="#E8C45A"/></svg></span>
+                            <span class="footer-social-name">Instagram</span>
+                            <span class="footer-social-arrow">↗</span>
+                        </a>
+
+                        <!-- YouTube -->
+                        <a class="footer-social" href="https://www.youtube.com/watch?v=BLGG1CAYVP4" target="_blank"
+                            rel="noopener noreferrer" aria-label="Visit YouTube">
+                            <span class="footer-social-icon"><svg class="social-logo youtube-logo" viewBox="0 0 24 24" role="img" aria-label="YouTube"><path fill="#FF0033" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8Z"/><path fill="#fff" d="m9.6 15.4 6.2-3.4-6.2-3.4z"/></svg></span>
+                            <span class="footer-social-name">YouTube</span>
+                            <span class="footer-social-arrow">↗</span>
+                        </a>
+
+                        <!-- Facebook -->
+                        <a class="footer-social" href="https://www.facebook.com/" target="_blank"
+                            rel="noopener noreferrer" aria-label="Visit Facebook">
+                            <span class="footer-social-icon"><svg class="social-logo facebook-logo" viewBox="0 0 24 24" role="img" aria-label="Facebook"><path fill="#1877F2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.3c0-3 1.8-4.7 4.5-4.7 1.3 0 2.6.2 2.6.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12Z"/></svg></span>
+                            <span class="footer-social-name">Facebook</span>
+                            <span class="footer-social-arrow">↗</span>
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <hr class="footer-line">
+
+            <!-- Copyright -->
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+
+                <p class="footer-copyright mb-0">
+                    &copy; 2026 Mountaineering. All Rights Reserved.
+                </p>
+
+                <p class="footer-copyright mb-0">
+                    Made for mountain lovers.
+                </p>
+
+            </div>
+        </div>
+    </footer>
+    <!-- Footer End -->
+
+
+    <!-- modal sec start -->
+    <div>
+        <!-- modal 1 -->
+        <div aria-hidden="true" aria-labelledby="techniqueModal1Label" class="modal fade mountain-modal"
+            id="techniqueModal1" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="techniqueModal1Label">Belaying Technique</h5><button
+                            aria-label="Close" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                            type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">
+                            Belaying is a rope-management technique used to protect
+                            a climber during climbing. A climbing partner controls
+                            the rope with a special belay device to help manage rope
+                            movement and reduce the distance of a fall. Proper
+                            training, communication, and attention are essential
+                            for belaying safely.
+                        </p>
+                        <p class="modal-extra-text mt-3">A belayer manages the rope so that a falling climber can be
+                            protected by the rope-and-anchor system. The belayer must use a compatible belay device,
+                            maintain control of the brake strand, and communicate clearly with the climber. Belaying
+                            requires hands-on instruction and practice; these notes are not a substitute for supervised
+                            training.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- modal 2 -->
+        <div aria-hidden="true" aria-labelledby="techniqueModal2Label" class="modal fade mountain-modal"
+            id="techniqueModal2" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="techniqueModal2Label">Footwork and Balance</h5><button
+                            aria-label="Close" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                            type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">
+                            Proper footwork and balance are essential techniques
+                            in mountaineering that help climbers maintain stability
+                            and control while navigating challenging terrains.
+                            These skills involve precise placement of feet and
+                            maintaining a low center of gravity.
+                        </p>
+                        <p class="modal-extra-text mt-3">Efficient footwork reduces unnecessary effort and helps a
+                            climber
+                            stay stable. Use the edges or toes of climbing shoes where appropriate, place feet
+                            deliberately,
+                            and keep body movements controlled. Practising quiet, accurate foot placements can improve
+                            confidence on both rock and uneven mountain terrain.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- modal 3 -->
+        <div aria-hidden="true" aria-labelledby="techniqueModal3Label" class="modal fade mountain-modal"
+            id="techniqueModal3" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="techniqueModal3Label">Handholds and Grips</h5><button
+                            aria-label="Close" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                            type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">
+                            Handholds and grips are important techniques used in
+                            rock climbing. Climbers use different rock edges, cracks,
+                            and surfaces to hold their body weight while moving
+                            upward. Proper hand placement and grip control help
+                            maintain balance and stability during a climb.
+                        </p>
+                        <p class="modal-extra-text mt-3">Different holds require different approaches: an edge may suit
+                            the
+                            fingertips, while a larger hold may allow an open-hand grip. Avoid squeezing harder than
+                            necessary, keep arms relaxed when possible, and use the legs to support much of the body's
+                            weight. Grip choice should suit the hold and the climber's position.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- modal 4 -->
+        <div aria-hidden="true" aria-labelledby="techniqueModal4Label" class="modal fade mountain-modal"
+            id="techniqueModal4" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="techniqueModal4Label">Ice Axe Techniques</h5><button
+                            aria-label="Close" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                            type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">
+                            Ice axe techniques are essential for safe ice climbing
+                            and mountaineering. These techniques include proper use
+                            of the ice axe for self-arrest, balance, and support
+                            on icy terrain. Learning these techniques helps climbers
+                            move more confidently in challenging conditions.
+                        </p>
+                        <p class="modal-extra-text mt-3">An ice axe can provide support on snow and ice and may be used
+                            for
+                            self-arrest in certain situations. The correct grip and technique depend on slope angle,
+                            snow
+                            conditions, and the type of axe. Practise under qualified instruction on a safe slope before
+                            relying on these skills during a climb.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- modal 5 -->
+        <div aria-hidden="true" aria-labelledby="techniqueModal5Label" class="modal fade mountain-modal"
+            id="techniqueModal5" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="techniqueModal5Label">Rappelling</h5><button aria-label="Close"
+                            class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">
+                            Rappelling is a technique used to descend a rock face
+                            or cliff using a rope and harness. It is an essential
+                            skill for mountaineers and climbers to safely navigate
+                            steep terrain. Proper rappelling techniques ensure
+                            controlled descent and minimize the risk of accidents.
+                        </p>
+                        <p class="modal-extra-text mt-3">Rappelling, also called abseiling, allows a climber to descend
+                            a
+                            rope using a suitable friction device and a secure anchor system. Before descending, the
+                            anchor,
+                            rope ends, knots, and device setup must be checked carefully. It is a technical skill that
+                            should be learned and practised with an experienced instructor.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- modal 6 -->
+        <div aria-hidden="true" aria-labelledby="techniqueModal6Label" class="modal fade mountain-modal"
+            id="techniqueModal6" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="techniqueModal6Label">Route Finding</h5><button aria-label="Close"
+                            class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">
+                            Route finding is the process of choosing a suitable
+                            path while climbing a mountain. Climbers study maps,
+                            terrain features, weather conditions, and possible
+                            obstacles to identify a safe and practical route.
+                            Good route-finding skills help climbers avoid dangerous
+                            areas and reach their destination more efficiently.
+                        </p>
+                        <p class="modal-extra-text mt-3">Route finding involves interpreting terrain and choosing a
+                            safe,
+                            practical line rather than simply following the most direct path. Climbers use maps,
+                            guidebooks,
+                            landmarks, weather information, and on-the-ground observation. Reassess the route as
+                            conditions
+                            change and be ready to retreat if the way ahead is unclear.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- modal 7 -->
+        <div aria-hidden="true" aria-labelledby="techniqueModal7Label" class="modal fade mountain-modal"
+            id="techniqueModal7" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="techniqueModal7Label">01. Maintain Balance</h5><button
+                            aria-label="Close" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                            type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">
+                            Practice proper foot placement and body positioning
+                            to maintain balance while climbing rocky and
+                            uneven surfaces.
+                        </p>
+                        <p class="modal-extra-text mt-3">Keep your centre of gravity over your feet and use a stable
+                            stance
+                            before reaching for the next hold. On uneven ground, slow down and test footholds before
+                            committing your weight. Practise balance on easy terrain before applying the skill on
+                            exposed
+                            routes.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- modal 8 -->
+        <div aria-hidden="true" aria-labelledby="techniqueModal8Label" class="modal fade mountain-modal"
+            id="techniqueModal8" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="techniqueModal8Label">02. Learn Rope Skills</h5><button
+                            aria-label="Close" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                            type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">
+                            Understand basic rope handling, knot tying,
+                            and belaying techniques through proper
+                            instruction and practice.
+                        </p>
+                        <p class="modal-extra-text mt-3">Rope skills include selecting and checking equipment, tying
+                            appropriate knots, managing rope, and communicating clearly within a team. The correct
+                            system
+                            depends on the climbing activity and conditions. Learn these skills through a qualified
+                            instructor and practise regularly with supervision.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- modal 9 -->
+        <div aria-hidden="true" aria-labelledby="techniqueModal9Label" class="modal fade mountain-modal"
+            id="techniqueModal9" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="techniqueModal9Label">03. Use Equipment Correctly</h5><button
+                            aria-label="Close" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                            type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">
+                            Learn how to use climbing equipment such as
+                            helmets, harnesses, ropes, crampons, and
+                            ice axes correctly.
+                        </p>
+                        <p class="modal-extra-text mt-3">Climbing equipment only helps when it is appropriate, correctly
+                            fitted, inspected, and used as intended. Learn the limits and correct setup of items such as
+                            helmets, harnesses, ropes, crampons, and ice axes. Follow manufacturer guidance and seek
+                            practical instruction before using technical gear.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- modal 10 -->
+        <div aria-hidden="true" aria-labelledby="techniqueModal10Label" class="modal fade mountain-modal"
+            id="techniqueModal10" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="techniqueModal10Label">04. Improve Navigation</h5><button
+                            aria-label="Close" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                            type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text">
+                            Practice reading maps, using a compass,
+                            and understanding mountain terrain to
+                            navigate climbing routes effectively.
+                        </p>
+                        <p class="modal-extra-text mt-3">Navigation combines map reading, compass use, GPS awareness,
+                            and
+                            observation of surrounding terrain. Check your position regularly instead of waiting until
+                            you
+                            are uncertain about the route. Carry a backup navigation method and understand that
+                            electronic
+                            devices can fail or lose power.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- modal sec end -->
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./script.js"></script>
+
+</html>

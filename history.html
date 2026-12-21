@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <title>PeakVista </title>
+    <link href="./banner/icon2.png" rel="icon" type="image/png" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="style.css" rel="stylesheet" />
+</head>
+
+<body>
+      <!-- Top Bar Start -->
+    <div class="container-fluid visitor-topbar py-2">
+        <div class="container d-flex justify-content-end align-items-center gap-4">
+            <span>
+                Visitors:
+                <span class="badge bg-warning text-dark" id="count">0</span>
+            </span>
+            <span>
+                Time:
+                <span class="badge bg-light text-dark" id="currentTime">
+                    --:--:--
+                </span>
+            </span>
+            <span>
+                Date:
+                <span class="badge bg-light text-dark" id="current-date">
+                    -- -- ----
+                </span>
+            </span>
+        </div>
+    </div>
+    <!-- Top Bar End -->
+
+
+    <!-- nav section start -->
+    <nav class="navbar navbar-expand-lg nav-body px-5">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img alt="" class="img img-fluid" src="./banner/Mountaineering Peaks Adventure Logo.png" width="150" />
+            </a>
+            <button aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation"
+                class="navbar-toggler" data-bs-target="#navbarNavAltMarkup" data-bs-toggle="collapse" type="button">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                <div class="navbar-nav ms-5 fw-medium nav">
+                    <a aria-current="page" class="nav-link" href="./home.html">Home</a>
+                    <a aria-current="page" class="nav-link" href="./history.html" id="active">History</a>
+                    <a aria-current="page" class="nav-link" href="./types.html">Types</a>
+                    <a aria-current="page" class="nav-link" href="./Techniques.html">Techniques</a>
+                    <a aria-current="page" class="nav-link" href="./safety.html">Safety &amp; Hazards</a>
+                    <a aria-current="page" class="nav-link" href="./gallery.html">Gallery</a>
+                    <a aria-current="page" class="nav-link" href="./about.html">About Us</a>
+                    <a aria-current="page" class="nav-link" href="./contact.html">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- nav section end -->
+
+<!-- featured section start -->
+    <section class="container-fluid bg-light py-5">
+        <div class="container">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold" id="heading">The History of <span class="">Mountaineering</span></h1>
+                    <p class="lead mt-3 txt">
+                        Discover how the spirit of exploration turned mountain climbing
+                        into one of the world's most inspiring adventures.
+                    </p>
+                    <div class="row g-3 mt-3">
+                        <div class="col-sm-6">
+                            <div class="bg-white rounded shadow-sm p-3 h-100">
+                                <h3 class="fw-bold mb-1">1953</h3>
+                                <p class="mb-0 text-secondary">First Everest ascent</p>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="bg-white rounded shadow-sm p-3 h-100">
+                                <h3 class="fw-bold mb-1">19th Century</h3>
+                                <p class="mb-0 text-secondary">The Golden Age</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card2 border-0 shadow-lg overflow-hidden">
+                        <img alt="Historic mountaineers exploring a mountain" class="img-fluid w-100"
+                            src="./History/Historical Mountaineering.webp" />
+                        <div class="card-body bg-white">
+                            <h5 class="card-title fw-bold mb-1">The Mountaineering Story</h5>
+                            <p class="card-text text-secondary mb-0">From first steps to great heights.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-5">
+                <div class="card-body p-4 p-md-5">
+                    <div class="history-intro">
+                        <h2 class="fw-bold mb-3" id="heading">Introduction</h2>
+                        <p class="text-black mb-0 txt">
+                            Mountaineering began with people exploring mountains for travel, trade,
+                            scientific research, and adventure. Over the centuries, improved equipment
+                            and climbing techniques helped it develop into an organized activity.
+                            The successful ascent of Mount Everest by Edmund Hillary and Tenzing Norgay
+                            in 1953 became one of its most memorable milestones. Today, mountaineering
+                            represents courage, teamwork, determination, and the desire to explore new heights.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- featured section end -->
+
+
+    <!-- early begins start -->
+    <div class="container py-2" id="early-beginnings">
+        <h2 class="text-center" id="heading">Early Beginnings of Mountaineering</h2>
+        <div class="row g-0 py-1">
+            <div class="card mb-3" style="max-width: 1500px; margin: 0 auto;">
+                <div class="row g-0">
+                    <div class="col-md-4">
+                        <img alt="..." class="img-fluid rounded-start h-100 w-100"
+                            src="./History/Early Beginnings.webp" />
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <h5 class="card-title">Early Beginnings</h5>
+                            <p class="card-text para3">Mountaineering began many centuries ago when people started
+                                exploring
+                                mountains for travel, trade, hunting, and scientific research. In the early days,
+                                mountains were considered difficult and dangerous places because of harsh weather, steep
+                                slopes, and unknown routes.
+
+                                As time passed, explorers became more interested in reaching mountain peaks. They began
+                                developing climbing techniques and using basic equipment to travel through challenging
+                                terrain. These early adventures helped build the foundation of modern mountaineering.
+
+                                During the 18th and 19th centuries, mountain climbing became increasingly popular,
+                                especially in the European Alps. More explorers started attempting difficult peaks,
+                                turning mountaineering into an organized adventure activity.</p>
+                            <button aria-label="Read more about Early Beginnings"
+                                class="btn btn-mountain modal-open-btn mt-3" data-bs-target="#historyModal1"
+                                data-bs-toggle="modal" type="button">Read More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- early begins end -->
+
+
+    <!-- the golden age start -->
+    <div class="container py-2">
+        <h2 class="text-center" id="heading">The Golden Age of Mountaineering</h2>
+        <div class="row g-0 py-1">
+            <div class="card mb-3" style="max-width: 1500px; margin: 0 auto;">
+                <div class="row g-0">
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <h5 class="card-title">Golden Age of Mountaineering</h5>
+                            <p class="card-text para3">The Golden Age of Mountaineering took place during the 19th
+                                century, mainly between 1854 and 1865. During this period, climbers began attempting
+                                some of the highest and most challenging peaks in the European Alps.
+
+                                Many famous mountains were successfully climbed for the first time. Explorers developed
+                                better climbing techniques, improved their equipment, and gained experience in dealing
+                                with difficult mountain conditions.
+
+                                This period played an important role in the development of modern mountaineering. It
+                                inspired future generations of climbers to explore new mountains and achieve greater
+                                challenges.</p>
+                            <button aria-label="Read more about Golden Age of Mountaineering"
+                                class="btn btn-mountain modal-open-btn mt-3" data-bs-target="#historyModal2"
+                                data-bs-toggle="modal" type="button">Read More</button>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <img alt="..." class="img-fluid rounded-start h-100 w-100"
+                            src="./History/Golden Age of Mountaineering.webp" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- the golden age end -->
+
+
+    <!-- the First Everest Summit start -->
+    <div class="container py-2">
+        <h2 class="text-center" id="heading">The First Everest Summit</h2>
+        <div class="row g-0 py-1">
+            <div class="card mb-3" style="max-width: 1500px; margin: 0 auto;">
+                <div class="row g-0">
+                    <div class="col-md-4">
+                        <img alt="..." class="img-fluid rounded-start h-100 w-100"
+                            src="./History/First Everest Summit (1953).webp" />
+                    </div>
+                    <div class="col-md-8">
+                        <div class="card-body">
+                            <h5 class="card-title">The First Everest Summit (1953)</h5>
+                            <p class="card-text para3">One of the greatest achievements in mountaineering history took
+                                place on 29 May 1953, when Sir Edmund Hillary from New Zealand and Tenzing Norgay, a
+                                Sherpa climber from Nepal, successfully reached the summit of Mount Everest.
+
+                                Standing at 8,848.86 meters, Mount Everest is the highest mountain above sea level.
+                                Reaching its summit was a major challenge because of extreme cold, strong winds, low
+                                oxygen levels, and dangerous climbing conditions.
+
+                                Their historic achievement became a symbol of courage, teamwork, and determination. It
+                                inspired climbers around the world to explore the highest peaks and pursue their own
+                                mountaineering dreams.</p>
+                            <button aria-label="Read more about The First Everest Summit (1953)"
+                                class="btn btn-mountain modal-open-btn mt-3" data-bs-target="#historyModal3"
+                                data-bs-toggle="modal" type="button">Read More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- the First Everest Summit end -->
+
+
+    <!-- Mountaineering Timeline Start -->
+    <section class="container py-5 timline-color">
+        <div class="text-center mb-5">
+            <h2 class="fw-bold" id="heading">
+                Mountaineering History Timeline
+            </h2>
+            <p class="lead text-secondary mt-3">
+                Explore the important events that shaped the history
+                of mountaineering throughout the years.
+            </p>
+        </div>
+        <div class="history-timeline">
+            <!-- 1786 -->
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <span class="timeline-year">1786</span>
+                    <h4>First Ascent of Mont Blanc</h4>
+                    <p>
+                        Jacques Balmat and Michel-Gabriel Paccard
+                        successfully reached the summit of Mont Blanc.
+                        This achievement became an important milestone
+                        in the development of modern mountaineering.
+                    </p>
+                </div>
+            </div>
+            <!-- 1865 -->
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <span class="timeline-year">1865</span>
+                    <h4>First Ascent of the Matterhorn</h4>
+                    <p>
+                        Edward Whymper and his climbing team successfully
+                        reached the summit of the Matterhorn in the Swiss Alps.
+                        This achievement marked one of the most famous
+                        moments of the Golden Age of Mountaineering.
+                    </p>
+                </div>
+            </div>
+            <!-- 1953 -->
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <span class="timeline-year">1953</span>
+                    <h4>First Successful Everest Summit</h4>
+                    <p>
+                        Edmund Hillary and Tenzing Norgay became the first
+                        confirmed climbers to reach the summit of Mount Everest.
+                        Their achievement inspired climbers around the world.
+                    </p>
+                </div>
+            </div>
+            <!-- 1978 -->
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <span class="timeline-year">1978</span>
+                    <h4>Everest Without Supplemental Oxygen</h4>
+                    <p>
+                        Reinhold Messner and Peter Habeler achieved the
+                        first successful ascent of Mount Everest without
+                        supplemental oxygen, setting a new milestone
+                        in high-altitude mountaineering.
+                    </p>
+                </div>
+            </div>
+            <!-- 1980 -->
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <span class="timeline-year">1980</span>
+                    <h4>First Solo Ascent of Everest</h4>
+                    <p>
+                        Reinhold Messner completed the first successful
+                        solo ascent of Mount Everest, demonstrating
+                        extraordinary skill and determination.
+                    </p>
+                </div>
+            </div>
+            <!-- Today -->
+            <div class="timeline-item">
+                <div class="timeline-content">
+                    <span class="timeline-year">Today</span>
+                    <h4>Modern Mountaineering</h4>
+                    <p>
+                        Modern mountaineering continues to grow with
+                        advanced climbing equipment, improved safety
+                        techniques, and explorers taking on new challenges
+                        across the world's highest mountains.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Mountaineering Timeline End -->
+
+
+
+    <!-- Closing Section Start -->
+    <div class="container mb-5">
+        <div class="text-center rounded p-4 p-md-5 mt-5 closing-sec">
+            <h2 class="mb-3 head1">
+                The Story of Mountaineering Continues
+            </h2>
+            <p class="lead mb-0">
+                From early explorers to modern climbers, mountaineering
+                has become a remarkable journey of courage, discovery,
+                and achievement. The history of mountain climbing
+                continues to inspire new generations to explore
+                the world's highest peaks.
+            </p>
+        </div>
+    </div>
+    <!-- Closing Section End -->
+
+
+   <!-- Ticker Start -->
+    <div class="ticker-bar">
+
+        <div class="ticker-label">
+            LATEST NEWS
+        </div>
+
+        <div class="ticker-content">
+            <div class="ticker-text">
+                <span>Welcome to PeakVista - Explore the Beauty of Mountains</span>
+                <span>Discover the World's Highest Peaks</span>
+                <span>Learn Mountaineering Techniques and Skills</span>
+                <span>Always Follow Mountain Safety Guidelines</span>
+                <span>Welcome to PeakVista - Explore the Beauty of Mountains</span>
+            </div>
+        </div>
+
+    </div>
+    <!-- Ticker End -->
+
+
+<!-- Footer Start -->
+    <footer class="footer mt-5">
+        <div class="container py-5">
+            <div class="row g-4">
+
+                <!-- Website Information -->
+                <div class="col-lg-4 col-md-6">
+                    <h2 class="footer-title fw-bold mb-3">
+                        MOUNTAINEERING
+                    </h2>
+
+                    <p class="footer-text">
+                        Discover the beauty of mountains and experience the thrill of adventure.
+                        Explore famous peaks, learn climbing techniques, and understand the
+                        importance of mountain safety.
+                    </p>
+
+                    <h6 class="footer-tagline mt-4">
+                        EXPLORE <span>•</span> CLIMB <span>•</span> DISCOVER
+                    </h6>
+                </div>
+
+                <!-- Website Navigation -->
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-heading mb-3">Quick Links</h5>
+
+                    <div class="row">
+                        <div class="col-6">
+                            <ul class="footer-links list-unstyled">
+                                <li><a href="./home.html">Home</a></li>
+                                <li><a href="./history.html">History</a></li>
+                                <li><a href="./types.html">Types</a></li>
+                                <li><a href="./Techniques.html">Techniques</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="col-6">
+                            <ul class="footer-links list-unstyled">
+                                <li><a href="./safety.html">Safety &amp; Hazards</a></li>
+                                <li><a href="./gallery.html">Gallery</a></li>
+                                <li><a href="./about.html">About Us</a></li>
+                                <li><a href="./contact.html">Contact Us</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact and Social Links -->
+                <div class="col-lg-4 col-md-12">
+                    <h5 class="footer-heading mb-3">Get In Touch</h5>
+
+                    <p class="footer-text mb-2">
+                        <i class="bi bi-envelope-fill me-2"></i>
+                        rehanarain12uto@gmail.com
+                    </p>
+
+                    <p class="footer-text mb-3">
+                        <i class="bi bi-geo-alt-fill me-2"></i>
+                        Pakistan
+                    </p>
+
+                    <h6 class="footer-social-title mb-3">
+                        Follow Our Adventure
+                    </h6>
+
+                    <div class="footer-social-list">
+
+                        <!-- Instagram -->
+                        <a class="footer-social" href="https://www.instagram.com/rehanarain35/" target="_blank"
+                            rel="noopener noreferrer" aria-label="Visit Instagram">
+                            <span class="footer-social-icon"><svg class="social-logo instagram-logo" viewBox="0 0 24 24" role="img" aria-label="Instagram"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#C13584" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="#C13584" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.2" fill="#E8C45A"/></svg></span>
+                            <span class="footer-social-name">Instagram</span>
+                            <span class="footer-social-arrow">↗</span>
+                        </a>
+
+                        <!-- YouTube -->
+                        <a class="footer-social" href="https://www.youtube.com/watch?v=BLGG1CAYVP4" target="_blank"
+                            rel="noopener noreferrer" aria-label="Visit YouTube">
+                            <span class="footer-social-icon"><svg class="social-logo youtube-logo" viewBox="0 0 24 24" role="img" aria-label="YouTube"><path fill="#FF0033" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8Z"/><path fill="#fff" d="m9.6 15.4 6.2-3.4-6.2-3.4z"/></svg></span>
+                            <span class="footer-social-name">YouTube</span>
+                            <span class="footer-social-arrow">↗</span>
+                        </a>
+
+                        <!-- Facebook -->
+                        <a class="footer-social" href="https://www.facebook.com/" target="_blank"
+                            rel="noopener noreferrer" aria-label="Visit Facebook">
+                            <span class="footer-social-icon"><svg class="social-logo facebook-logo" viewBox="0 0 24 24" role="img" aria-label="Facebook"><path fill="#1877F2" d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.3c0-3 1.8-4.7 4.5-4.7 1.3 0 2.6.2 2.6.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12Z"/></svg></span>
+                            <span class="footer-social-name">Facebook</span>
+                            <span class="footer-social-arrow">↗</span>
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <hr class="footer-line">
+
+            <!-- Copyright -->
+            <div class="d-flex flex-wrap justify-content-between align-items-center gap-2">
+
+                <p class="footer-copyright mb-0">
+                    &copy; 2026 Mountaineering. All Rights Reserved.
+                </p>
+
+                <p class="footer-copyright mb-0">
+                    Made for mountain lovers.
+                </p>
+
+            </div>
+        </div>
+    </footer>
+    <!-- Footer End -->
+
+
+    <!-- modal sec start -->
+    <div>
+        <!-- Modal 1 -->
+        <div aria-hidden="true" aria-labelledby="historyModal1Label" class="modal fade mountain-modal"
+            id="historyModal1" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="historyModal1Label">Early Beginnings</h5><button aria-label="Close"
+                            class="btn-close btn-close-white" data-bs-dismiss="modal" type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text para3">Mountaineering began many centuries ago when people started
+                            exploring
+                            mountains for travel, trade, hunting, and scientific research. In the early days,
+                            mountains were considered difficult and dangerous places because of harsh weather, steep
+                            slopes, and unknown routes.
+
+                            As time passed, explorers became more interested in reaching mountain peaks. They began
+                            developing climbing techniques and using basic equipment to travel through challenging
+                            terrain. These early adventures helped build the foundation of modern mountaineering.
+
+                            During the 18th and 19th centuries, mountain climbing became increasingly popular,
+                            especially in the European Alps. More explorers started attempting difficult peaks,
+                            turning mountaineering into an organized adventure activity.</p>
+                        <p class="modal-extra-text mt-3">For much of history, mountains were crossed for practical
+                            reasons
+                            rather than for sport. Explorers, traders, local communities, and scientists travelled
+                            through
+                            mountain regions and gradually developed knowledge of routes and terrain. These journeys
+                            helped
+                            build the experience that later shaped recreational mountaineering.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 2 -->
+        <div aria-hidden="true" aria-labelledby="historyModal2Label" class="modal fade mountain-modal"
+            id="historyModal2" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="historyModal2Label">Golden Age of Mountaineering</h5><button
+                            aria-label="Close" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                            type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text para3">The Golden Age of Mountaineering took place during the 19th
+                            century, mainly between 1854 and 1865. During this period, climbers began attempting
+                            some of the highest and most challenging peaks in the European Alps.
+
+                            Many famous mountains were successfully climbed for the first time. Explorers developed
+                            better climbing techniques, improved their equipment, and gained experience in dealing
+                            with difficult mountain conditions.
+
+                            This period played an important role in the development of modern mountaineering. It
+                            inspired future generations of climbers to explore new mountains and achieve greater
+                            challenges.</p>
+                        <p class="modal-extra-text mt-3">During this period, many major Alpine peaks were climbed for
+                            the
+                            first time, and mountaineering became an organized pursuit. Guides, climbing parties,
+                            improved
+                            equipment, and written route accounts helped the sport develop. The era also established
+                            traditions that continue to influence modern alpine climbing.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Modal 3 -->
+        <div aria-hidden="true" aria-labelledby="historyModal3Label" class="modal fade mountain-modal"
+            id="historyModal3" tabindex="-1">
+            <div class="modal-dialog modal-dialog-centered">
+                <div class="modal-content mountain-modal-content">
+                    <div class="modal-header mountain-modal-header">
+                        <h5 class="modal-title" id="historyModal3Label">The First Everest Summit (1953)</h5><button
+                            aria-label="Close" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                            type="button"></button>
+                    </div>
+                    <div class="modal-body mountain-modal-body">
+                        <p class="card-text para3">One of the greatest achievements in mountaineering history took
+                            place on 29 May 1953, when Sir Edmund Hillary from New Zealand and Tenzing Norgay, a
+                            Sherpa climber from Nepal, successfully reached the summit of Mount Everest.
+
+                            Standing at 8,848.86 meters, Mount Everest is the highest mountain above sea level.
+                            Reaching its summit was a major challenge because of extreme cold, strong winds, low
+                            oxygen levels, and dangerous climbing conditions.
+
+                            Their historic achievement became a symbol of courage, teamwork, and determination. It
+                            inspired climbers around the world to explore the highest peaks and pursue their own
+                            mountaineering dreams.</p>
+                        <p class="modal-extra-text mt-3">The successful ascent became a landmark in exploration and
+                            mountaineering. Hillary and Norgay reached the summit as part of a British expedition led by
+                            John Hunt. Their achievement reflected teamwork among climbers, Sherpa support staff, and
+                            the
+                            wider expedition team.</p>
+                    </div>
+                    <div class="modal-footer mountain-modal-footer"><button class="btn btn-outline-mountain"
+                            data-bs-dismiss="modal" type="button">Close</button></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- modal sec end -->
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+<script src="./script.js"></script>
+
+</html>
