@@ -5,7 +5,9 @@
 
 
 // Date and Time Start
-function showDateTime() {
+
+setInterval(function () {
+
     let now = new Date();
 
     document.getElementById("currentTime").innerText =
@@ -13,12 +15,10 @@ function showDateTime() {
 
     document.getElementById("current-date").innerText =
         now.toLocaleDateString();
-}
 
-showDateTime();
-setInterval(showDateTime, 1000);
+}, 1000);
+
 // Date and Time End
-
 
 // Contact Page Map Start
 // This map runs only on the Contact Us page where the map element exists.
